@@ -18,4 +18,9 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    `https://raw.githubusercontent.com/sofea170722/kids-shorts/main/videos/YYYY-MM-DD-slug.mp4`
 7. Send the video and its title/description to the owner and ASK for approval. Upload only after a clear yes.
 8. Upload with Zapier YouTube "Upload Video": the raw URL as video, category 27 (Education), made_for_kids true, privacy public, language en.
-9. Add the row to `log.md`, strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
+9. Add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
+   - Animals & nature → Animal Fun Facts for Kids (PLfZNTAcRk1BU)
+   - Fun science → Fun Science for Kids (PLVvUZWatj4BQ)
+   - Maths & counting, Words & spelling → Maths & Words for Kids (PLQ0Lq_TVlAVc)
+   - Friday quiz → the playlist of the quiz's subject
+10. Add the row to `log.md`, strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
