@@ -11,7 +11,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - Narration: short sentences a 6-year-old understands; each line's `at` time matches its caption.
    - Make the narration warm and human, never flat: talk TO the child ("Hey friends!", "Guess what?", "Can you believe it?"),
      use exclamation and question marks, "..." for a little suspense pause, and CAPITALS on the one word to stress.
-     Leave breathing room: at least 0.4 s between lines. Voice and speed come from meta.json (default af_heart, speed 0.95).
+     Leave breathing room: at least 0.4 s between lines. Channel narrator: ALWAYS voice af_heart ("Voice A", chosen by the owner), speed 0.95 — set both in meta.json.
 4. Draw stills (`python3 render.py still t1 t2 ...`) and look at them before the full render.
 5. `sh tools/build.sh episodes/YYYY-MM-DD-slug` → `videos/YYYY-MM-DD-slug.mp4`
 6. Commit and push to `main`. The file is then at
