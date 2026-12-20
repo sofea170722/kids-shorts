@@ -3,6 +3,7 @@
 Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for Kids, ages 6–9, English.
 
 1. `sh tools/setup.sh`
+1b. Read PLAYBOOK.md and follow it: it defines the host (Ollie the Octopus), the structure and the quality bar.
 2. Pick today's theme from `topics.md` (weekday, Malaysia time) and the first unused topic. Check the facts against reliable sources; skip any topic that can't be confirmed.
 3. Create `episodes/YYYY-MM-DD-slug/` with `render.py`, `lines.json`, `sfx.json`, `meta.json` (copy the octopus folder as a pattern).
    - Write a NEW scene plan and NEW drawing code each day: own characters/backgrounds, different layouts and jokes. Do not reuse the octopus scenes with words swapped — YouTube does not pay for templated, mass-produced videos.
@@ -34,3 +35,5 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - Maths & counting, Words & spelling → Maths & Words for Kids (PLQ0Lq_TVlAVc)
    - Friday quiz → the playlist of the quiz's subject
 10. Add the row to `log.md`, strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
+
+10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
