@@ -1,0 +1,54 @@
+# Topic plan — ages 6–9, English
+
+Weekday themes (Malaysia time):
+- Monday: Fun science
+- Tuesday: Animals & nature
+- Wednesday: Maths & counting
+- Thursday: Words & spelling
+- Friday: Quick quiz (mixed)
+- Saturday / Sunday: Animals & nature, Fun science (alternate)
+
+Each topic must be checked against a reliable source before use. Strike through a topic once used (and add it to log.md).
+
+## Fun science
+- Why is the sky blue?
+- Why do we see lightning before we hear thunder?
+- Why does ice float?
+- How do rainbows form?
+- Why do magnets stick to the fridge?
+- Where does the Sun go at night? (Earth spins)
+- Why do we have seasons? (tilt — keep simple)
+- How do plants drink water?
+
+## Animals & nature
+- ~~Octopus has 3 hearts and blue blood~~
+- A snail can sleep for days — check before use
+- Why do cats purr?
+- How do bees make honey?
+- Why are flamingos pink? (their food)
+- Giraffes have the same number of neck bones as us (7)
+- Hornbills of Malaysia — why the big helmet?
+- Orangutans build a new nest every night
+
+## Maths & counting
+- Count by 2s with socks
+- What is half? (pizza)
+- Shapes in a football (pentagons & hexagons)
+- Why is zero special?
+- Even and odd with pairs of shoes
+- Telling time: the big hand and little hand
+- Patterns in nature (sunflower spirals — keep simple)
+
+## Words & spelling
+- Silent letters: knight, knee, know
+- Words that sound the same: sea / see
+- Opposites game
+- Compound words: sun + flower
+- How many letters in the alphabet? Vowels A E I O U
+- Animal sounds words (onomatopoeia, simply)
+
+## Quick quiz (Friday)
+- Guess the animal from 3 clues
+- Which is heavier: a kilo of feathers or a kilo of rocks?
+- Count the shapes
+- Spot the odd one out
