@@ -16,7 +16,16 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 5. `sh tools/build.sh episodes/YYYY-MM-DD-slug` → `videos/YYYY-MM-DD-slug.mp4`
 6. Commit and push to `main`. The file is then at
    `https://raw.githubusercontent.com/sofea170722/kids-shorts/main/videos/YYYY-MM-DD-slug.mp4`
-7. Send the video and its title/description to the owner and ASK for approval. Upload only after a clear yes.
+6b. Write the title, description, hashtags and tags (put them in meta.json):
+   - Title: under 70 characters, the hook plus one emoji, ending "| Fun Facts for Kids" (or "| Kids Quiz", "| Maths for Kids" etc.). At most ONE hashtag in the title.
+   - Description: 2 short lines on what kids learn, then "A new fun fact every evening on KidsStories4u!", then a blank line, then 8–12 hashtags on one line, in this order:
+     a) 3 hashtags that matter most (YouTube shows up to 3 above the title): #Shorts plus the theme tag plus the topic tag, e.g. #Shorts #AnimalFacts #Octopus
+     b) channel set: #KidsLearning #FunFactsForKids #EducationalVideos #KidsStories4u
+     c) theme set — Science: #ScienceForKids #STEMforKids | Animals: #AnimalFactsForKids #NatureForKids | Maths: #MathForKids #CountingForKids | Words: #SpellingForKids #EnglishForKids | Quiz: #KidsQuiz #BrainTeasersForKids
+     d) 1–3 topic tags naming the real subject (#OceanAnimals, #Rainbow, #Fractions ...)
+   - Every hashtag must describe this video. Never add trending or unrelated hashtags, never more than 15 (YouTube ignores ALL hashtags past 60 and can remove videos with misleading ones), no spaces or symbols inside a hashtag.
+   - Tags field (not hashtags): 8–12 search phrases parents type, e.g. "octopus facts for kids", "animal facts for kids", "science for kids", "educational shorts for kids", "fun facts for kids".
+7. Send the video and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
 8. Upload with Zapier YouTube "Upload Video": the raw URL as video, category 27 (Education), made_for_kids true, privacy public, language en.
 9. Add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
    - Animals & nature → Animal Fun Facts for Kids (PLfZNTAcRk1BU)
