@@ -25,7 +25,8 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
      d) 1–3 topic tags naming the real subject (#OceanAnimals, #Rainbow, #Fractions ...)
    - Every hashtag must describe this video. Never add trending or unrelated hashtags, never more than 15 (YouTube ignores ALL hashtags past 60 and can remove videos with misleading ones), no spaces or symbols inside a hashtag.
    - Tags field (not hashtags): 8–12 search phrases parents type, e.g. "octopus facts for kids", "animal facts for kids", "science for kids", "educational shorts for kids", "fun facts for kids".
-7. Send the video and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
+6c. Also write an Instagram Reel caption for PARENTS (Instagram is 13+): the hook with 1–3 emoji, one line inviting the parent to ask their child the quiz question, "New 30-second fun fact for kids every evening. Full videos on YouTube: KidsStories4u (link in bio)", then 8–10 hashtags: #FunFactsForKids #KidsLearning #EducationalVideos #ParentingTips #HomeschoolMalaysia #KidsActivities #LearningIsFun plus the theme and topic tags. The owner posts it to @kidsstories4u by hand.
+7. Send the video FILE (so the owner can save and share it to Instagram) and its title/description/hashtags/tags and the Instagram caption to the owner and ASK for approval. Upload only after a clear yes.
 8. Upload with Zapier YouTube "Upload Video": the raw URL as video, category 27 (Education), made_for_kids true, privacy public, language en.
 9. Add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
    - Animals & nature → Animal Fun Facts for Kids (PLfZNTAcRk1BU)
