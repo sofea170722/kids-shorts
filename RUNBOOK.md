@@ -9,6 +9,9 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - No copyrighted or known characters, no real people. Keep captions between y=230 and y=1450 and away from the right edge (Shorts buttons).
    - 25–40 seconds: hook in the first 2 seconds, 3–4 facts, end with a one-question quiz.
    - Narration: short sentences a 6-year-old understands; each line's `at` time matches its caption.
+   - Make the narration warm and human, never flat: talk TO the child ("Hey friends!", "Guess what?", "Can you believe it?"),
+     use exclamation and question marks, "..." for a little suspense pause, and CAPITALS on the one word to stress.
+     Leave breathing room: at least 0.4 s between lines. Voice and speed come from meta.json (default af_heart, speed 0.95).
 4. Draw stills (`python3 render.py still t1 t2 ...`) and look at them before the full render.
 5. `sh tools/build.sh episodes/YYYY-MM-DD-slug` → `videos/YYYY-MM-DD-slug.mp4`
 6. Commit and push to `main`. The file is then at

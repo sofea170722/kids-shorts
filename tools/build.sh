@@ -11,6 +11,7 @@ WORK=$(mktemp -d); cd "$WORK"
 cp "$EP/render.py" . && sed -i "s#'../../tools'#'$ROOT/tools'#" render.py
 python3 render.py
 python3 "$ROOT/tools/music.py" "$DUR" "$EP/sfx.json" music.wav "$SEED"
-python3 "$ROOT/tools/narrate.py" "$EP/lines.json" voice.wav "$DUR" "$VOICE" 1.05
+SPEED=$(python3 -c "import json;print(json.load(open('$EP/meta.json')).get('speed',0.95))")
+python3 "$ROOT/tools/narrate.py" "$EP/lines.json" voice.wav "$DUR" "$VOICE" "$SPEED"
 sh "$ROOT/tools/mix.sh" video.mp4 music.wav voice.wav "$ROOT/videos/$NAME.mp4"
 echo "built videos/$NAME.mp4"

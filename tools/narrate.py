@@ -16,11 +16,11 @@ SR = 24000
 buf = np.zeros(int(total * SR) + SR, dtype=np.float32)
 cursor = 0.0
 for ln in lines:
-    a, sr = k.create(ln['text'], voice=voice, speed=speed, lang='en-us')
+    a, sr = k.create(ln['text'], voice=voice, speed=speed, lang='en-gb' if voice.startswith('b') else 'en-us')
     # trim leading/trailing silence
     idx = np.where(np.abs(a) > 0.01)[0]
     if len(idx): a = a[max(0, idx[0] - 600): idx[-1] + 1200]
-    start = max(ln['at'], cursor + 0.15)
+    start = max(ln['at'], cursor + 0.4)
     i = int(start * SR)
     buf[i:i + len(a)] += a[:len(buf) - i]
     cursor = start + len(a) / SR
