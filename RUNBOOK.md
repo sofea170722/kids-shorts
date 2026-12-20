@@ -37,3 +37,11 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 10. Add the row to `log.md`, strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
 
 10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
+
+## Sundays: weekly compilation (long-form, for watch hours and TV viewing)
+Besides the daily Short, on Sundays also build "Ollie's Week of Fun Facts #N" (N = number of compilations in log.md + 1):
+1. Take the Shorts uploaded in the last 7 days (from log.md; at least 4, else skip this week and say so).
+2. Write plan.json (see tools/compile.py): a warm intro naming 2–3 of the week's highlights, one narrated "link" line per Short that teases it as a question ("Next... can YOU guess which bird is pink?"), and a friendly outro. Put it in episodes/YYYY-MM-DD-week-N/plan.json.
+3. `python3 tools/compile.py episodes/YYYY-MM-DD-week-N/plan.json videos/YYYY-MM-DD-week-N.mp4`, look at a few frames, commit and push.
+4. Title: "Ollie's Week of Fun Facts #N 🐙 | <2-3 topics> | Learning Videos for Kids". Description: "Your child will learn: ..." with one line per fact, timestamps (00:00 Intro, then each card's start), "A new fun fact every day on KidsStories4u!", then hashtags per the rules (no #Shorts; use #KidsLearning #EducationalVideosForKids #FunFactsForKids + theme/topic tags).
+5. Send it to the owner together with the day's Short and ask for approval of each separately. After a yes, upload it like a Short (same settings, category 27, made_for_kids true, public), add it to every playlist whose theme it contains, and log it in log.md under "Compilations".
