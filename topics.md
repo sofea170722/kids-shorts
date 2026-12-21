@@ -11,7 +11,7 @@ Weekday themes (Malaysia time):
 Each topic must be checked against a reliable source before use. Strike through a topic once used (and add it to log.md).
 
 ## Fun science
-- Why is the sky blue?
+- ~~Why is the sky blue?~~
 - Why do we see lightning before we hear thunder?
 - Why does ice float?
 - How do rainbows form?
