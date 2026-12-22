@@ -32,16 +32,15 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
      d) 1–3 topic tags naming the real subject (#OceanAnimals, #Rainbow, #Fractions ...)
    - Every hashtag must describe this video. Never add trending or unrelated hashtags, never more than 15 (YouTube ignores ALL hashtags past 60 and can remove videos with misleading ones), no spaces or symbols inside a hashtag.
    - Tags field (not hashtags): 8–12 search phrases parents type, e.g. "octopus facts for kids", "animal facts for kids", "science for kids", "educational shorts for kids", "fun facts for kids".
-6c. Also write an Instagram Reel caption for PARENTS (Instagram is 13+): the hook with 1–3 emoji, one line inviting the parent to ask their child the quiz question, "New 30-second fun fact for kids every evening. Full videos on YouTube: KidsStories4u (link in bio)", then 8–10 hashtags: #FunFactsForKids #KidsLearning #EducationalVideos #ParentingTips #HomeschoolMalaysia #KidsActivities #LearningIsFun plus the theme and topic tags. It is posted to @kidsstories4u automatically in step 9b, after the owner approves the YouTube upload.
-7. Send the video FILE (so the owner can save and share it to Instagram) and its title/description/hashtags/tags and the Instagram caption to the owner and ASK for approval. Upload only after a clear yes.
+6c. No Instagram: since 2026-12-22 the owner wants YouTube only. Do not write an Instagram caption or post a Reel.
+7. Send the video FILE (so the owner can save and share it to Instagram) and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
 8. Upload with Zapier YouTube "Upload Video": the raw URL as video, category 27 (Education), made_for_kids true, privacy public, language en.
 9. Add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
    - Animals & nature → Animal Fun Facts for Kids (PLfZNTAcRk1BU)
    - Fun science → Fun Science for Kids (PLVvUZWatj4BQ)
    - Maths & counting, Words & spelling → Maths & Words for Kids (PLQ0Lq_TVlAVc)
    - Friday quiz → the playlist of the quiz's subject
-9b. Post the same video as an Instagram Reel to @kidsstories4u (Instagram business account id 17841478691118834, linked through the "Test" Facebook Page) with Zapier Instagram for Business "Publish Video": the raw GitHub URL as the video, the 6c caption, posted as a Reel. This is covered by the owner's yes for the YouTube upload. If the Reel fails, tell the owner and send the file + caption so they can post it by hand.
-10. Add the row to `log.md` (with the Reel permalink if posted), strike the topic in `topics.md`, put the youtube_id and instagram_permalink in `meta.json`, commit and push.
+10. Add the row to `log.md` strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
 
 10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
 
