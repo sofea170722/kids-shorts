@@ -44,6 +44,17 @@ export class Eye {
   }
   set(x, y, open = 1, sq = 0, tilt = 0) { this.b.rotation.set(-y * 0.42, x * 0.5, 0); this.u.rotation.set(lerp(0.42, -0.95, clamp(open, 0, 1.15)) + y * -0.12, 0, tilt, 'ZXY'); this.l.rotation.set(lerp(lerp(0.42, 0.95, clamp(open)), 0.3, sq * clamp(open)), 0, 0); }
 }
+// Small shiny button eye. Same set() as Eye; squeeze > 0.6 turns it into a happy closed arc.
+export class ButtonEye {
+  constructor(r = 0.17) { this.r = r; const g = this.g = new THREE.Group(), q = this.q = new THREE.Group(), dk = new THREE.MeshBasicMaterial({ color: '#23102f' }), wh = new THREE.MeshBasicMaterial({ color: '#ffffff' }), b = ball(r, dk, 36); b.scale.set(0.86, 1.12, 0.45); b.castShadow = false; q.add(b); this.hl = [[-0.28, 0.42, 0.33], [0.3, -0.4, 0.17]].map(([x, y, k]) => { const m = ball(r * k, wh, 20); m.castShadow = false; m.p = V(x * r, y * r, r * 0.42); m.scale.z = 0.3; m.layers.set(1); q.add(m); return m; }); const T = this.arc = new Tube(dk, 24, 10); T.mesh.castShadow = false; T.update(f => { const a = Math.PI * (0.08 + 0.84 * f); return V(-Math.cos(a) * r * 0.95, Math.sin(a) * r * 0.8 - r * 0.25, r * 0.2); }, f => r * 0.2 * Math.sqrt(Math.max(0.05, Math.min(1, f * 12, (1 - f) * 12)))); g.add(q, T.mesh); }
+  set(x, y, open = 1, sq = 0, tilt = 0) { const happy = sq > 0.6; this.q.visible = !happy; this.arc.mesh.visible = happy; const r = this.r; this.q.position.set(x * r * 0.42, y * r * 0.4, 0); this.q.scale.set(1 + 0.12 * (1 - clamp(open)), Math.max(0.12, open * (1 - 0.35 * sq)), 1); this.q.rotation.z = tilt * 0.4; this.hl.forEach(m => m.position.set(m.p.x + x * r * 0.14, m.p.y + y * r * 0.12, m.p.z)); }
+}
+// Ollie's own eyes (owner's favourite): white, big black pupil, two sparkles, no eyelids. Same set() as Eye.
+export class ClassicEye {
+  constructor(r = 0.285) { this.r = r; const g = this.g = new THREE.Group(), q = this.q = new THREE.Group(), M = c => new THREE.MeshBasicMaterial({ color: c }), dk = M('#1b1230'), w = ball(r, M('#ffffff'), 40); w.scale.set(0.96, 1.08, 0.4); w.castShadow = false; this.p = new THREE.Group(); const b = ball(r * 0.65, dk, 36); b.scale.set(1, 1.06, 0.3); b.castShadow = false; this.p.add(b); for (const [x, y, k] of [[-0.22, 0.24, 0.2], [0.2, -0.2, 0.1]]) { const m = ball(r * k, M('#ffffff'), 20); m.scale.z = 0.3; m.position.set(x * r, y * r, r * 0.17); m.castShadow = false; m.layers.set(1); this.p.add(m); } q.add(w, this.p);
+    const T = this.arc = new Tube(dk, 24, 10); T.mesh.castShadow = false; T.update(f => { const a = Math.PI * (0.08 + 0.84 * f); return V(-Math.cos(a) * r * 0.75, Math.sin(a) * r * 0.62 - r * 0.25, r * 0.2); }, f => r * 0.13 * Math.sqrt(Math.max(0.05, Math.min(1, f * 12, (1 - f) * 12)))); g.add(q, T.mesh); }
+  set(x, y, open = 1, sq = 0) { const happy = sq > 0.75, r = this.r, L = Math.max(1, Math.hypot(x, y)); this.q.visible = !happy; this.arc.mesh.visible = happy; this.q.scale.set(1 + 0.1 * (1 - clamp(open)), Math.max(0.1, open * (1 - 0.18 * sq)), 1); this.p.position.set(x / L * r * 0.3, y / L * r * 0.36, r * 0.36); }
+}
 function mouthTex() { const c = document.createElement('canvas'); c.width = c.height = 256; const x = c.getContext('2d'), g = x.createLinearGradient(0, 0, 0, 256); g.addColorStop(0, '#2a0716'); g.addColorStop(1, '#6d1730'); x.fillStyle = g; x.fillRect(0, 0, 256, 256); x.fillStyle = '#f0607c'; x.beginPath(); x.ellipse(128, 262, 88, 108, 0, 0, 7); x.fill(); x.fillStyle = 'rgba(255,170,180,.55)'; x.beginPath(); x.ellipse(128, 225, 40, 40, 0, 0, 7); x.fill(); x.fillStyle = '#fffaf0'; x.beginPath(); x.roundRect(34, -30, 188, 76, 26); x.fill(); const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; return t; }
 // Mouth wrapped on a surface: on(x, y) -> point. set(width, open 0..1, smile -1..1)
 export class Mouth {
@@ -60,33 +71,33 @@ function blush(on, x, y, r, color, op) { const g = new THREE.PlaneGeometry(2, 2,
 const place = (o, q, k = 1) => { o.position.copy(q); o.lookAt(q.clone().multiplyScalar(4)); };
 
 // ---------- Ollie, storybook version. Stands on y = 0 ----------
-export class ToonOllie {
-  constructor() {
-    const g = this.g = new THREE.Group(), body = skin('#a55cf5', { sss: '#ff3f8a', sssK: 0.2, rim: '#ffb0e0', rimK: 0.4, bump: 0.25, freq: 4 }), arm = skin('#a55cf5', { sss: '#ff3f8a', sssK: 0.2, rim: '#ffb0e0', rimK: 0.4, mott: 0.05 }), lidM = skin('#9148e6', { sss: '#ff3f8a', sssK: 0.14, rim: '#ffb0e0', rimK: 0.2, mott: 0.04 }), dark = skin('#6a2cc4', { mott: 0.05, rimK: 0.1 });
-    const kk = y => y > 0 ? 1 + 0.10 * y : 1 - 0.20 * y * y, HY = 1.24, hg = new THREE.SphereGeometry(1, 80, 60), p = hg.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i), k = kk(y); p.setXYZ(i, p.getX(i) * k, y * HY, p.getZ(i) * k - 0.12 * Math.max(0, y) ** 2); } hg.computeVertexNormals();
+export class ToonOllie { // eyes: 'classic' (default, owner's favourite), 'button' or 'round'
+  constructor({ eyes = 'classic' } = {}) {
+    const g = this.g = new THREE.Group(), body = skin('#b06cf8', { sss: '#ff3f8a', sssK: 0.2, rim: '#ffb0e0', rimK: 0.4, bump: 0.25, freq: 4 }), arm = skin('#b06cf8', { sss: '#ff3f8a', sssK: 0.2, rim: '#ffb0e0', rimK: 0.4, mott: 0.05 }), lidM = skin('#9148e6', { sss: '#ff3f8a', sssK: 0.14, rim: '#ffb0e0', rimK: 0.2, mott: 0.04 }), dark = skin('#7d3bd8', { mott: 0.05, rimK: 0.1 }), mouthM = new THREE.MeshBasicMaterial({ color: '#4a1a5e' });
+    const kk = y => y > 0 ? 1 + 0.03 * y : 1 + 0.05 * y * y * (1 + y) * 4 - 0.06 * y * y, HY = 1.06, hg = new THREE.SphereGeometry(1, 80, 60), p = hg.attributes.position; for (let i = 0; i < p.count; i++) { const y = p.getY(i), k = kk(y); p.setXYZ(i, p.getX(i) * k, y * HY, p.getZ(i) * k - 0.12 * Math.max(0, y) ** 2); } hg.computeVertexNormals();
     const on = this.on = (x, y, out = 1) => { const yy = clamp(y / HY, -0.99, 0.99), k = kk(yy), z = Math.sqrt(Math.max(0.0001, 1 - yy * yy - (x / k) ** 2)) * k; return V(x, y, z * out - 0.12 * Math.max(0, yy) ** 2 + (out - 1) * 0.5); };
-    const H = this.head = new THREE.Group(); H.position.y = 1.62; g.add(H); const h = new THREE.Mesh(hg, body); h.castShadow = h.receiveShadow = true; H.add(h);
-    for (const [x, y, r] of [[-0.62, 0.62, 0.12], [-0.42, 0.86, 0.075], [0.66, 0.56, 0.1], [0.5, 0.82, 0.06], [0.1, 1.05, 0.09], [-0.8, 0.3, 0.06]]) { const s = ball(r, dark, 24); s.castShadow = false; place(s, on(x, y)); s.scale.z = 0.1; s.layers.set(1); H.add(s); }
-    this.eyes = [-1, 1].map(s => { const e = new Eye(0.36, lidM); e.g.position.copy(on(s * 0.38, 0.1)).add(V(0, 0, -0.13)); e.g.rotation.y = s * 0.2; H.add(e.g); return e; });
+    const H = this.head = new THREE.Group(); H.position.y = 1.44; g.add(H); const h = new THREE.Mesh(hg, body); h.castShadow = h.receiveShadow = true; H.add(h);
+    for (const [x, y, r] of [[-0.52, 0.66, 0.11], [-0.32, 0.84, 0.065], [0.6, 0.6, 0.085], [0.44, 0.8, 0.05]]) { const s = ball(r, dark, 24); s.castShadow = false; place(s, on(x, y)); s.scale.z = 0.1; s.layers.set(1); H.add(s); }
+    this.eyes = [-1, 1].map(s => { const b = eyes !== 'round', e = eyes === 'classic' ? new ClassicEye() : b ? new ButtonEye(0.175) : new Eye(0.225, lidM); const q = on(s * 0.41, eyes === 'classic' ? 0.03 : -0.02); e.g.position.copy(q); if (b) e.g.lookAt(q.clone().multiplyScalar(4)); else { e.g.position.add(V(0, 0, -0.085)); e.g.rotation.y = s * 0.2; } H.add(e.g); return e; });
     this.brow = [-1, 1].map(s => { const b = new Tube(dark, 20, 12); b.mesh.castShadow = false; H.add(b.mesh); return b; });
-    this.cheek = [-1, 1].map(s => { const c = blush(on, s * 0.64, -0.36, 0.2, '#ff5f9c', 0.4); H.add(c); return c; });
-    this.mouth = new Mouth(on, -0.42, dark); H.add(this.mouth.g);
+    this.cheek = [-1, 1].map(s => { const c = blush(on, s * 0.69, -0.31, 0.17, '#ff6fa8', 0.7); H.add(c); return c; });
+    this.mouth = new Mouth(on, -0.3, mouthM, 0.02); H.add(this.mouth.g);
     const suck = skin('#ffc2e2', { mott: 0.05, sssK: 0.1, rimK: 0.15 }), sg = new THREE.TorusGeometry(0.6, 0.34, 10, 18); this.arms = [];
     for (let i = 0; i < 8; i++) { const T = new Tube(arm, 44, 18); g.add(T.mesh); const sk = []; for (let k = 0; k < 22; k++) { const s = new THREE.Mesh(sg, suck); g.add(s); sk.push(s); } this.arms.push({ T, sk, a: (i + 0.5) / 8 * 2 * Math.PI }); }
   }
   // o: look [x,y], open, squeeze, brow (up +), worry (inner ends up +), mw/mo/ms mouth width/open/smile, tilt, turn, nod, sq (squash -..+), rise, armL/armR 0..1, wave
   update(t, o = {}) {
-    const H = this.head, b = 0.012 * Math.sin(t * 2.6), q = 1 + (o.sq ?? 0) + b; H.scale.set(1 / Math.sqrt(q), q, 1 / Math.sqrt(q)); H.position.y = 1.62 + (o.rise ?? 0) + (q - 1) * 1.1; H.rotation.set(o.nod ?? 0, o.turn ?? 0, (o.tilt ?? 0) + 0.015 * Math.sin(t * 1.4), 'YXZ');
+    const H = this.head, b = 0.012 * Math.sin(t * 2.6), q = 1 + (o.sq ?? 0) + b; H.scale.set(1 / Math.sqrt(q), q, 1 / Math.sqrt(q)); H.position.y = 1.44 + (o.rise ?? 0) + (q - 1) * 1.1; H.rotation.set(o.nod ?? 0, o.turn ?? 0, (o.tilt ?? 0) + 0.015 * Math.sin(t * 1.4), 'YXZ');
     const lk = o.look ?? [0, 0], op = o.open ?? 0.85, bl = o.blink ?? 1, wr = o.worry ?? 0; this.eyes.forEach((e, i) => e.set(lk[0], lk[1], op * bl, o.squeeze ?? 0, (i ? -1 : 1) * wr * 0.25));
-    this.brow.forEach((B, i) => { const s = i ? 1 : -1, y = 0.56 + 0.13 * (o.brow ?? 0) + (o.browD ?? 0) * s * 0.06; B.update(f => { const x = lerp(0.16, 0.62, f), yy = y + 0.09 * Math.sin(Math.PI * f) + wr * 0.13 * (0.5 - f); return this.on(s * x, yy, 1.03); }, f => 0.052 * Math.pow(Math.sin(Math.PI * clamp(f * 0.94 + 0.03)), 0.5)); });
-    this.mouth.set(o.mw ?? 0.3, o.mo ?? 0, o.ms ?? 0.6, o.skew ?? 0); this.cheek.forEach(c => c.material.opacity = 0.45 + 0.35 * (o.squeeze ?? 0));
+    this.brow.forEach((B, i) => { B.mesh.visible = Math.max(Math.abs(wr), Math.abs(o.browD ?? 0)) > 0.12; const s = i ? 1 : -1, y = 0.42 + 0.1 * (o.brow ?? 0) + (o.browD ?? 0) * s * 0.06; B.update(f => { const x = lerp(0.29, 0.54, f), yy = y + 0.05 * Math.sin(Math.PI * f) + wr * 0.13 * (0.5 - f); return this.on(s * x, yy, 1.03); }, f => 0.001 + 0.032 * clamp(Math.max(Math.abs(wr), Math.abs(o.browD ?? 0)) * 1.6) * Math.pow(Math.sin(Math.PI * clamp(f * 0.94 + 0.03)), 0.5)); });
+    this.mouth.set((o.mw ?? 0.3) * 0.56, o.mo ?? 0, o.ms ?? 0.6, o.skew ?? 0); this.cheek.forEach(c => c.material.opacity = 0.8 + 0.2 * (o.squeeze ?? 0));
     this.arms.forEach(({ T, sk, a }, i) => {
-      const up = i === 6 ? (o.armL ?? 0) : i === 1 ? (o.armR ?? 0) : 0, s = i === 6 ? -1 : 1, N = 44, L = 2.45, pts = [], az = lerp(a, s * 1.05 + (s < 0 ? 2 * Math.PI : 0), up), dn = i % 2 ? 1 : -1, ta = [];
-      let P = V(Math.sin(az) * 0.42, 0.78 + (o.rise ?? 0) * 0.6, Math.cos(az) * 0.42); const cl = 3.9 + 0.35 * Math.sin(t * 1.1 + i * 2.1);
+      const up = i === 6 ? (o.armL ?? 0) : i === 1 ? (o.armR ?? 0) : 0, s = i === 6 ? -1 : 1, N = 44, L = 1.95, pts = [], az = lerp(a, s * 1.05 + (s < 0 ? 2 * Math.PI : 0), up), dn = i % 2 ? 1 : -1, ta = [];
+      let P = V(Math.sin(az) * 0.4, 0.7 + (o.rise ?? 0) * 0.6, Math.cos(az) * 0.42); const cl = 3.9 + 0.35 * Math.sin(t * 1.1 + i * 2.1);
       for (let n = 0; n <= N; n++) { const f = n / N; pts.push(P.clone());
         const rest = f < 0.14 ? lerp(-0.35, -0.95, f / 0.14) : f < 0.42 ? lerp(-0.95, 0, io((f - 0.14) / 0.28)) : f < 0.6 ? 0.04 : cl * Math.pow((f - 0.6) / 0.4, 1.35), raise = lerp(-0.12, 1.5, io((f - 0.06) / 0.36)) + (o.wave ?? 0) * Math.sin(t * 8.5 - f * 3.2) * 0.5 * f - 1.9 * Math.max(0, f - 0.7) / 0.3;
         const an = lerp(rest + 0.07 * Math.sin(t * 1.7 + i * 1.3 - f * 4) * f, raise, up), aa = az + dn * 0.55 * f * f * (1 - up), d = V(Math.sin(aa) * Math.cos(an), Math.sin(an), Math.cos(aa) * Math.cos(an)); ta.push([an, aa]); P = P.clone().addScaledVector(d, L / N); }
-      const at = f => { const x = f * N, n = Math.min(N - 1, Math.floor(x)); return pts[n].clone().lerp(pts[n + 1], x - n); }, rf = f => lerp(0.31, 0.075, Math.pow(f, 0.8)) * (f > 0.96 ? Math.sqrt(Math.max(0.02, 1 - ((f - 0.96) / 0.04) ** 2)) : 1);
+      const at = f => { const x = f * N, n = Math.min(N - 1, Math.floor(x)); return pts[n].clone().lerp(pts[n + 1], x - n); }, rf = f => lerp(0.33, 0.1, Math.pow(f, 0.8)) * (f > 0.96 ? Math.sqrt(Math.max(0.02, 1 - ((f - 0.96) / 0.04) ** 2)) : 1);
       const lift = Math.max(0, ...pts.map((p, n) => rf(n / N) * 0.95 - p.y)) * (1 - up); pts.forEach((p, n) => p.y = Math.max(p.y, lerp(rf(n / N) * 0.92, p.y, up))); T.update(at, rf);
       sk.forEach((m, k) => { const f = 0.3 + (k >> 1) * 0.062, n = Math.min(N, Math.round(f * N)), [an, aa] = ta[n], r = rf(f), sd = (k % 2 ? 1 : -1), side = V(Math.cos(aa), 0, -Math.sin(aa)), und = V(Math.sin(aa) * Math.sin(an), -Math.cos(an), Math.cos(aa) * Math.sin(an)); if (up > 0.3) und.lerp(V(0, 0, 1), 0.75 * up).normalize(); const nn = und.multiplyScalar(0.88).addScaledVector(side, 0.48 * sd).normalize(), c = at(f); m.position.copy(c).addScaledVector(nn, r * 0.96); m.lookAt(m.position.clone().add(nn).applyMatrix4(this.g.matrixWorld)); m.scale.setScalar(r * 0.36); });
     });
