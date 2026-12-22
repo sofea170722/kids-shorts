@@ -4,3 +4,4 @@
 |---|---|---|---|
 | 2026-12-20 | Animals | Octopus has 3 hearts | https://youtube.com/shorts/86IgRXADAkU |
 | 2026-12-21 | Science | Why is the sky blue? | https://youtube.com/shorts/2Y9uZ2O1kq0 |
+| 2026-12-22 | Animals | A snail can nap for months | https://youtube.com/shorts/PukGQ_o4P9Q (Reel skipped) |

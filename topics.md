@@ -22,7 +22,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 
 ## Animals & nature
 - ~~Octopus has 3 hearts and blue blood~~
-- A snail can sleep for days — check before use
+- ~~A snail can sleep for days~~ (used as: a snail can nap for months)
 - Why do cats purr?
 - How do bees make honey?
 - Why are flamingos pink? (their food)
