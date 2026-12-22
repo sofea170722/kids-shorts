@@ -27,7 +27,6 @@ Goal: kids LOVE it and ask for the next one; parents TRUST it and choose it. Eng
 - Facts must be correct and checked; simplify but never say something false.
 - Title promises what the video delivers — no clickbait, no ALL-CAPS shouting titles beyond one word, no fake urgency.
 - Description line 1 says what the child learns: "Your child will learn: ...".
-- Instagram caption gives parents a conversation starter ("Ask your little one: ...").
 - Safe and kind: no scary or gross-out content, no danger to copy, no brands, no "buy" messages, positive messages.
 
 ## Never

@@ -33,7 +33,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - Every hashtag must describe this video. Never add trending or unrelated hashtags, never more than 15 (YouTube ignores ALL hashtags past 60 and can remove videos with misleading ones), no spaces or symbols inside a hashtag.
    - Tags field (not hashtags): 8–12 search phrases parents type, e.g. "octopus facts for kids", "animal facts for kids", "science for kids", "educational shorts for kids", "fun facts for kids".
 6c. No Instagram: since 2026-12-22 the owner wants YouTube only. Do not write an Instagram caption or post a Reel.
-7. Send the video FILE (so the owner can save and share it to Instagram) and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
+7. Send the video FILE and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
 8. Upload with Zapier YouTube "Upload Video": the raw URL as video, category 27 (Education), made_for_kids true, privacy public, language en.
 9. Add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
    - Animals & nature → Animal Fun Facts for Kids (PLfZNTAcRk1BU)
