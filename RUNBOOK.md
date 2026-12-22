@@ -5,6 +5,12 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 1. `sh tools/setup.sh`
 1b. Read PLAYBOOK.md and follow it: it defines the host (Ollie the Octopus), the structure and the quality bar.
 2. Pick today's theme from `topics.md` (weekday, Malaysia time) and the first unused topic. Check the facts against reliable sources; skip any topic that can't be confirmed.
+2b. **3D is the default look (owner's request, 2026-12-22).** Make every new Short in 3D; the 2D way below is only a fallback if 3D rendering is broken (then tell the owner).
+   - Pattern: `episodes/2026-12-21-blue-sky-3d/`. The folder needs `scene3d.js` (3D world, `export default (canvas,w,h) => update(t)`), `render.py` (captions only, `main3d(captions, sys.argv)`), `lines.json`, `sfx.json`, `meta.json`.
+   - `tools/kit3d.js` has the stage, sky, lights, 3D Ollie (raise a tentacle, talk, look, sunglasses, helmet), sea, lifebuoy, clouds, sun, tubes and light waves. Model the day's topic characters and places fresh in `scene3d.js`; do not reuse the sky episode's scenes. Add generally useful parts to the kit.
+   - `update(t)` must depend only on t (seeded `rng`, no Math.random). Move the camera in each scene, keep Ollie in the lower middle, and leave the top (y 230-620 of 1920) clear for captions.
+   - Stills: `W3D=540 node tools/render3d.js <episode dir> still <prefix> t1 t2 ...`. White objects on a pale sky disappear and lights above the kit's levels blow out to white: check for both.
+   - `sh tools/build.sh <episode dir>` renders the 3D layer, captions and sound. It takes about 6 minutes for 39 s, so run it in the background or with a 10-minute timeout.
 3. Create `episodes/YYYY-MM-DD-slug/` with `render.py`, `lines.json`, `sfx.json`, `meta.json` (copy the octopus folder as a pattern).
    - Write a NEW scene plan and NEW drawing code each day: own characters/backgrounds, different layouts and jokes. Do not reuse the octopus scenes with words swapped — YouTube does not pay for templated, mass-produced videos.
    - No copyrighted or known characters, no real people. Keep captions between y=230 and y=1450 and away from the right edge (Shorts buttons).

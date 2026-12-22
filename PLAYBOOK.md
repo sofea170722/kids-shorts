@@ -3,7 +3,7 @@
 Goal: kids LOVE it and ask for the next one; parents TRUST it and choose it. Engaging, never manipulative.
 
 ## Our host: Ollie the Octopus
-- Ollie (the purple octopus from the first Short, drawn with kit.octopus) is the channel's friendly host in EVERY Short — he can wear a hat, hold a prop, react, be surprised. Same character, new scene every day.
+- Ollie (the purple octopus; in 3D since 2026-12-22, class `Ollie` in tools/kit3d.js) is the channel's friendly host in EVERY Short — he can wear a hat, hold a prop, react, be surprised. Same character, new scene every day.
 - Ollie's opening line (voice): "Hey friends! It's Ollie!" — keep it under 1.5 s, then straight into the hook.
 - Ollie's sign-off: "Learn something new? Give me a high five!" with a tentacle high-five, then the quiz.
 - Topic characters (a bee, a rainbow, a number) are drawn fresh each time and can talk to Ollie.
