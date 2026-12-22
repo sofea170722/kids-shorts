@@ -14,6 +14,29 @@ def countdown(ctx, t, t0, y=960, step=0.8, col='#FF8A1E'):
     ctx.set_line_width(18); ctx.arc(540, y, 130, -math.pi / 2, -math.pi / 2 + 2 * math.pi * (1 - ph)); ctx.set_source_rgb(*hexc(col)[:3]); ctx.stroke()
     text(ctx, str(n), 540, y, 160, fill='#1A1446', stroke='#FFFFFF', pop=ease_out_back(ph / 0.3))
 
+_VO = None
+def story_captions(ctx, t, y=330, size=92, hi='#FFD93B', until=None):
+    """Word-by-word captions that follow the voice (reads voice.json written by narrate.py): 2-4 words at a time, spoken word bigger and coloured."""
+    global _VO
+    if _VO is None:
+        import json; _VO = []
+        for ln in json.load(open('voice.json')):
+            g = []
+            for i, (w, s) in enumerate(ln['words']):
+                g.append([w, s])
+                if w[-1] in '.!?,…:;' or len(g) == 4 or sum(len(x[0]) + 1 for x in g) > 15 or i == len(ln['words']) - 1: _VO.append([g, ln['end']]); g = []
+        for a, b in zip(_VO, _VO[1:]): a[1] = min(b[0][0][1], a[1] + 0.35) if b[0][0][1] > a[1] else b[0][0][1]
+        _VO[-1][1] += 0.4
+    for g, end in _VO:
+        if g[0][1] - 0.05 <= t < end:
+            ctx.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size)
+            ex = [ctx.text_extents(w) for w, _ in g]; wd = [e[4] for e in ex]; sp = size * 0.3; tot = sum(wd) + sp * (len(g) - 1); k = min(1, 900 / tot); x = 540 - tot * k / 2
+            cur = max((i for i, (w, s) in enumerate(g) if t >= s - 0.03), default=0)
+            for i in sorted(range(len(g)), key=lambda i: i == cur):
+                cx = x + (sum(wd[:i]) + sp * i + wd[i] / 2) * k; on = i == cur; b = 1 + 0.1 * clamp((t - g[i][1]) / 0.08) if on else 1
+                text(ctx, g[i][0], cx, y + (0.35 * size + ex[i][1] + ex[i][3] / 2) * k, size * k, fill=hi if on else '#FFFFFF', pop=b * (0.85 + 0.15 * clamp((t - g[0][1] + 0.05) / 0.12)))
+            return
+
 def main3d(captions, argv, layer='layer3d.mp4', out='video.mp4'):
     if len(argv) > 1 and argv[1] == 'still':
         for ts in argv[2:]:

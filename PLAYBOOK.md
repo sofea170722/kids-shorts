@@ -3,7 +3,7 @@
 Goal: kids LOVE it and ask for the next one; parents TRUST it and choose it. Engaging, never manipulative.
 
 ## Our host: Ollie the Octopus
-- Ollie (the purple octopus; in 3D since 2026-12-22, class `Ollie` in tools/kit3d.js) is the channel's friendly host in EVERY Short — he can wear a hat, hold a prop, react, be surprised. Same character, new scene every day.
+- Ollie (the purple octopus; class `ToonOllie` in tools/toon3d.js since 2026-12-23) is the channel's friendly host in EVERY Short — he can wear a hat, hold a prop, react, be surprised. Same character, new scene every day.
 - Topic characters (a bee, a rainbow, a number) are drawn fresh each time and can talk to Ollie.
 
 ## Storytelling (owner's choice, 2026-12-23): "But... So you..."

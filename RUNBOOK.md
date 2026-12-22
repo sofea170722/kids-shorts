@@ -5,21 +5,24 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 1. `sh tools/setup.sh`
 1b. Read PLAYBOOK.md and follow it: it defines the host (Ollie the Octopus), the structure and the quality bar.
 2. Pick today's theme from `topics.md` (weekday, Malaysia time) and the first unused topic. Check the facts against reliable sources; skip any topic that can't be confirmed.
-2b. **3D is the default look (owner's request, 2026-12-22).** Make every new Short in 3D; the 2D way below is only a fallback if 3D rendering is broken (then tell the owner).
-   - Pattern: `episodes/2026-12-21-blue-sky-3d/`. The folder needs `scene3d.js` (3D world, `export default (canvas,w,h) => update(t)`), `render.py` (captions only, `main3d(captions, sys.argv)`), `lines.json`, `sfx.json`, `meta.json`.
-   - `tools/kit3d.js` has the stage, sky, lights, 3D Ollie (raise a tentacle, talk, look, sunglasses, helmet), sea, lifebuoy, clouds, sun, tubes and light waves. Model the day's topic characters and places fresh in `scene3d.js`; do not reuse the sky episode's scenes. Add generally useful parts to the kit.
-   - `update(t)` must depend only on t (seeded `rng`, no Math.random). Move the camera in each scene, keep Ollie in the lower middle, and leave the top (y 230-620 of 1920) clear for captions.
-   - Stills: `W3D=540 node tools/render3d.js <episode dir> still <prefix> t1 t2 ...`. White objects on a pale sky disappear and lights above the kit's levels blow out to white: check for both.
-   - `sh tools/build.sh <episode dir>` renders the 3D layer, captions and sound. It takes about 6 minutes for 39 s, so run it in the background or with a 10-minute timeout.
-3. Create `episodes/YYYY-MM-DD-slug/` with `render.py`, `lines.json`, `sfx.json`, `meta.json` (copy the octopus folder as a pattern).
-   - Write a NEW scene plan and NEW drawing code each day: own characters/backgrounds, different layouts and jokes. Do not reuse the octopus scenes with words swapped — YouTube does not pay for templated, mass-produced videos.
+2b. **Storybook 3D is the default look (owner's choice, 2026-12-23).** Thin ink outlines, flat two-tone shading, bright simple colours, one main object on a pale surface, softly blurred outdoor background. The older soft 3D look (`episodes/2026-12-22-snail-nap/`, kit3d.js only) is the fallback if this one breaks (then tell the owner).
+   - Pattern: `samples/toon-socks/` (the first 10 s of the socks story; for the "Count by 2s with socks" episode you may continue from it). The folder needs `scene3d.js` (`export default (canvas,w,h) => update(t)`, may be async), `render.py`, `lines.json`, `sfx.json`, `meta.json`.
+   - `tools/toon3d.js`: `toonStage` (outlines, blurred `S.bg` scene), `paint(color, {shine, vc, map, side})` for every surface, `seaside(S)` background and `deck(S)`, `ToonOllie` (look, open, squeeze, blink, brow, worry, mouth mw/mo/ms, sq, rise, turn, tilt, armL/armR, wave), `Eye`, `Mouth`, `sign` (numbers and words), `arrow`, `sock`, `Cat`. Model each day's objects fresh with `paint` and add generally useful ones to the kit. Vary the place too: build other backgrounds in `S.bg` (garden, kitchen window, playground, snowy hill). Never copy another channel's objects or scenery.
+   - Objects on layer 1 get no outline (blush, painted-on spots); layer 2 is drawn on top of everything (signs). Cut objects open to show the inside; use `arrow` for pushes and pulls.
+   - Acting: a small wind-up before each move, overshoot and settle after it, Ollie's eyes always on what matters. Time every action to the word it belongs to (`python3 tools/narrate.py` writes the word times next to the wav as .json).
+   - `update(t)` must depend only on t (seeded `rng`, no Math.random). Keep the top (y 230-430 of 1920) clear for captions, the main object in the middle, and nothing important at the left or right edge or hidden behind a sign.
+   - Captions: `story_captions(c, t)` in render.py follows the voice word by word; add `pill`/`countdown` only for the quiz.
+   - Stills: `W3D=540 node tools/render3d.js <episode dir> still <prefix> t1 t2 ...`; check at least one still per line of narration.
+   - Build: `W3D=900 sh tools/build.sh <episode dir>` in the background with nohup and check on it; it takes about 1 s per frame (25-30 minutes for 55 s), longer than one command may run. If time is short use W3D=720.
+3. Create `episodes/YYYY-MM-DD-slug/` with `render.py`, `lines.json`, `sfx.json`, `meta.json` (pattern: see 2b).
+   - Write a NEW scene plan and NEW drawing code each day: own characters/backgrounds, different layouts and jokes. Do not reuse an earlier episode's scenes with words swapped — YouTube does not pay for templated, mass-produced videos.
    - No copyrighted or known characters, no real people. Keep captions between y=230 and y=1450 and away from the right edge (Shorts buttons).
    - 45–60 seconds, told in the "But... So you..." way described under Storytelling in PLAYBOOK.md.
-   - Narration: short sentences a 6-year-old understands; each line's `at` time matches its caption.
+   - Narration: short sentences a 6-year-old understands.
    - Narration: calm, clear and playful, spoken to "you" (see Storytelling in PLAYBOOK.md; it replaces the old "Hey friends!" style). Use "..." for a small suspense pause.
      Leave breathing room: at least 0.4 s between lines. Channel narrator: ALWAYS voice af_heart ("Voice A", chosen by the owner), speed 0.95 — set both in meta.json.
-4. Draw stills (`python3 render.py still t1 t2 ...`) and look at them before the full render.
-5. `sh tools/build.sh episodes/YYYY-MM-DD-slug` → `videos/YYYY-MM-DD-slug.mp4`
+4. Draw stills (see 2b) and look at them before the full render.
+5. `W3D=900 sh tools/build.sh episodes/YYYY-MM-DD-slug` → `videos/YYYY-MM-DD-slug.mp4`
 6. Commit and push to `main`. The file is then at
    `https://raw.githubusercontent.com/sofea170722/kids-shorts/main/videos/YYYY-MM-DD-slug.mp4`
 6b. Write the title, description, hashtags and tags (put them in meta.json):
@@ -39,7 +42,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - Fun science → Fun Science for Kids (PLVvUZWatj4BQ)
    - Maths & counting, Words & spelling → Maths & Words for Kids (PLQ0Lq_TVlAVc)
    - Friday quiz → the playlist of the quiz's subject
-10. Add the row to `log.md` strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
+10. Add the row to `log.md`, strike the topic in `topics.md`, put the youtube_id in `meta.json`, commit and push.
 
 10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
 
