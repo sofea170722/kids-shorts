@@ -1,6 +1,6 @@
 # Topic plan — ages 6–9, English
 
-Weekday themes (Malaysia time):
+Weekday themes (by RELEASE day, Malaysia time; each Short is made the afternoon before):
 - Monday: Fun science
 - Tuesday: Animals & nature
 - Wednesday: Maths & counting

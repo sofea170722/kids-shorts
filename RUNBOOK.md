@@ -2,9 +2,11 @@
 
 Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for Kids, ages 6–9, English.
 
+**Schedule (owner's choice, 2026-12-23): each Short is made the afternoon BEFORE its release day and goes public at 9:00 am Malaysia time.** The run starts about 4:10 pm, just after YouTube's daily upload limit resets (midnight Pacific = 4 pm Malaysia, 3 pm from mid-March to early November). "Release day" below means tomorrow; use it for the theme, the folder date and the log.
+
 1. `sh tools/setup.sh`
 1b. Read PLAYBOOK.md and follow it: it defines the host (Ollie the Octopus), the structure and the quality bar.
-2. Pick today's theme from `topics.md` (weekday, Malaysia time) and the first unused topic. Check the facts against reliable sources; skip any topic that can't be confirmed.
+2. Pick the release day's theme from `topics.md` (tomorrow's weekday, Malaysia time) and the first unused topic. Check the facts against reliable sources; skip any topic that can't be confirmed.
 2b. **Storybook 3D is the default look (owner's choice, 2026-12-23).** Thin ink outlines, flat two-tone shading, bright simple colours, one main object on a pale surface, softly blurred outdoor background. The older soft 3D look (`episodes/2026-12-22-snail-nap/`, kit3d.js only) is the fallback if this one breaks (then tell the owner).
    - Pattern: `samples/toon-socks/` (the first 10 s of the socks story; for the "Count by 2s with socks" episode you may continue from it). The folder needs `scene3d.js` (`export default (canvas,w,h) => update(t)`, may be async), `render.py`, `lines.json`, `sfx.json`, `meta.json`.
    - `tools/toon3d.js`: `toonStage` (outlines, blurred `S.bg` scene), `paint(color, {shine, vc, map, side})` for every surface, `seaside(S)` background and `deck(S)`, `ToonOllie` (cute version chosen by the owner 2026-12-23: his classic eyes = white with a big black pupil and sparkles, no eyelids; round head, blush, chubby arms; keep the eyes the default size; `squeeze` above 0.75 gives happy closed eyes; about 2.5 tall; look, open, squeeze, blink, brow, worry, mouth mw/mo/ms, sq, rise, turn, tilt, armL/armR, wave), `Eye`, `Mouth`, `sign` (numbers and words), `arrow`, `sock`, `Cat`. Model each day's objects fresh with `paint` and add generally useful ones to the kit. Vary the place too: build other backgrounds in `S.bg` (garden, kitchen window, playground, snowy hill). Never copy another channel's objects or scenery.
@@ -27,7 +29,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    `https://raw.githubusercontent.com/sofea170722/kids-shorts/main/videos/YYYY-MM-DD-slug.mp4`
 6b. Write the title, description, hashtags and tags (put them in meta.json):
    - Title: under 70 characters, the hook plus one emoji, ending "| Fun Facts for Kids" (or "| Kids Quiz", "| Maths for Kids" etc.). At most ONE hashtag in the title.
-   - Description: 2 short lines on what kids learn, then "A new fun fact every evening on KidsStories4u!", then a blank line, then 8–12 hashtags on one line, in this order:
+   - Description: 2 short lines on what kids learn, then "A new fun fact every morning on KidsStories4u!", then a blank line, then 8–12 hashtags on one line, in this order:
      a) 3 hashtags that matter most (YouTube shows up to 3 above the title): #Shorts plus the theme tag plus the topic tag, e.g. #Shorts #AnimalFacts #Octopus
      b) channel set: #KidsLearning #FunFactsForKids #EducationalVideos #KidsStories4u
      c) theme set — Science: #ScienceForKids #STEMforKids | Animals: #AnimalFactsForKids #NatureForKids | Maths: #MathForKids #CountingForKids | Words: #SpellingForKids #EnglishForKids | Quiz: #KidsQuiz #BrainTeasersForKids
@@ -36,8 +38,10 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - Tags field (not hashtags): 8–12 search phrases parents type, e.g. "octopus facts for kids", "animal facts for kids", "science for kids", "educational shorts for kids", "fun facts for kids".
 6c. No Instagram: since 2026-12-22 the owner wants YouTube only. Do not write an Instagram caption or post a Reel.
 7. Send the video FILE and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
-8. Upload with Zapier YouTube "Upload Video": the raw URL as video, category 27 (Education), made_for_kids true, privacy public, language en.
-9. Add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
+8. Upload with Zapier YouTube "Upload Video" as soon as the owner says yes: the raw URL as video, category 27 (Education), made_for_kids true, privacy **private**, language en, notify_subscribers true.
+   - 429 (Too Many Requests) means the upload limit shared by all Zapier users is used up, not a broken connection or link. Check the channel for a duplicate, then retry after the next reset or ask the owner to upload by hand.
+8b. At 9:00 am Malaysia time on the release day, make it public with a videos.update call (Zapier "Make API Mutating Request": PUT https://www.googleapis.com/youtube/v3/videos?part=status, body id + status {privacyStatus public, selfDeclaredMadeForKids true, embeddable true, license youtube, publicStatsViewable true}). This is not an upload, so the upload limit does not apply. Set it up with send_later in the same session. Read the video back and check it says public and made for kids. If approval comes after 9 am, upload it as public straight away.
+9. Once it is public, add the new video to its theme playlist with Zapier YouTube "Add Video to Playlist":
    - Animals & nature → Animal Fun Facts for Kids (PLfZNTAcRk1BU)
    - Fun science → Fun Science for Kids (PLVvUZWatj4BQ)
    - Maths & counting, Words & spelling → Maths & Words for Kids (PLQ0Lq_TVlAVc)
