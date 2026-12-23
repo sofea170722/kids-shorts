@@ -40,7 +40,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 - Patterns in nature (sunflower spirals — keep simple)
 
 ## Words & spelling
-- Silent letters: knight, knee, know
+- ~~Silent letters: knight, knee, know~~
 - Words that sound the same: sea / see
 - Opposites game
 - Compound words: sun + flower
