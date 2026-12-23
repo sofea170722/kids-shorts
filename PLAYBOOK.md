@@ -16,7 +16,7 @@ Tell ONE story that builds or solves ONE thing step by step. The child is the he
 6. "Congratulations! You just [built / solved / discovered] ..."
 7. One quick quiz question with a 3-2-1 countdown and its answer, then a tiny callback joke with Ollie that leads back into the first shot.
 
-Voice and words: calm, clear, a little playful; speak to "you", present tense. Sentences of 3–9 words. One idea per sentence. A short breath between lines and a longer one before each "But". Excitement comes from the story, not from shouting: at most 3 exclamation marks and 3 CAPITALS words in the whole script.
+Voice and words: clear, warm and full of feeling (every line has a mood, see RUNBOOK.md step 3; owner's request 2026-12-24), never shouting; speak to "you", present tense. Sentences of 3–9 words. One idea per sentence. A short breath between lines and a longer one before each "But". Excitement comes from the story, not from shouting: at most 3 exclamation marks and 3 CAPITALS words in the whole script.
 Pictures: one main object in one place for the whole story. It changes in front of the child at every "So you...", exactly when the line is spoken. Move the camera close for details, cut the object open to show the inside, use big simple arrows for pushes and pulls. Earlier steps stay visible so the child sees how far it has come.
 Captions: 2–5 words at a time, in step with the voice, the key word bold and coloured.
 Ollie: he is the one doing the steps or getting into the funny trouble. No opening greeting or high-five line is needed.

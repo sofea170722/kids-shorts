@@ -22,6 +22,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - 45–60 seconds, told in the "But... So you..." way described under Storytelling in PLAYBOOK.md.
    - Narration: short sentences a 6-year-old understands.
    - Narration: calm, clear and playful, spoken to "you" (see Storytelling in PLAYBOOK.md; it replaces the old "Hey friends!" style). Use "..." for a small suspense pause.
+     **Emotion (owner's request, 2026-12-24):** give EVERY line in lines.json a "mood" that fits its story moment: curious, excited, surprised, proud, playful, worried, sad, secret, sleepy, neutral. Put *stars* around the one word to stress (0-2 per line). Change mood as the story turns (worried at "But...", curious at questions, excited at the fix, proud at "Congratulations", secret or sleepy for soft jokes); avoid the same mood more than 3 lines in a row. Example: {"text": "But the sky goes *dark*.", "mood": "worried", "at": 5.9}. Same Voice A always. Strength 1 is the default (EXPRESSION=1). Run narrate.py first, then time the pictures to the words, since moods change the pace. Match Ollie's face to the mood.
      Leave breathing room: at least 0.4 s between lines. Channel narrator: ALWAYS voice af_heart ("Voice A", chosen by the owner), speed 0.95 — set both in meta.json.
 4. Draw stills (see 2b) and look at them before the full render.
 5. `W3D=900 sh tools/build.sh episodes/YYYY-MM-DD-slug` → `videos/YYYY-MM-DD-slug.mp4`
