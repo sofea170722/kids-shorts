@@ -31,7 +31,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 - Orangutans build a new nest every night
 
 ## Maths & counting
-- Count by 2s with socks
+- ~~Count by 2s with socks~~
 - What is half? (pizza)
 - Shapes in a football (pentagons & hexagons)
 - Why is zero special?
