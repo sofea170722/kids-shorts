@@ -1,0 +1,132 @@
+[
+ {
+  "text": "You want to call a *brave* knight.",
+  "mood": "playful",
+  "at": 0.3
+ },
+ {
+  "text": "So you spell what you *hear.* N. I. G. H. T.",
+  "mood": "curious",
+  "at": 2.3
+ },
+ {
+  "text": "But the sky goes *dark.*",
+  "mood": "worried",
+  "at": 6.25
+ },
+ {
+  "text": "You spelled night... the one with the *moon.*",
+  "mood": "sad",
+  "at": 8.29
+ },
+ {
+  "text": "So you add one more letter. A *K,* at the front.",
+  "mood": "curious",
+  "at": 11.64
+ },
+ {
+  "text": "The *sun* is back. And here's your *knight!*",
+  "mood": "excited",
+  "at": 15.02
+ },
+ {
+  "text": "But say it out *loud.* Knight.",
+  "mood": "curious",
+  "at": 17.63
+ },
+ {
+  "text": "Where did the K go?",
+  "mood": "surprised",
+  "at": 20.18
+ },
+ {
+  "text": "It's there, but it makes *no* sound. That's called a *silent* letter.",
+  "mood": "secret",
+  "at": 21.78
+ },
+ {
+  "text": "So you look for more.",
+  "mood": "curious",
+  "at": 27.02
+ },
+ {
+  "text": "Knee.",
+  "mood": "playful",
+  "at": 28.85
+ },
+ {
+  "text": "Knock.",
+  "mood": "playful",
+  "at": 30.04
+ },
+ {
+  "text": "Know.",
+  "mood": "excited",
+  "at": 31.31
+ },
+ {
+  "text": "And here's a surprise. Long ago, people *really* said that K.",
+  "mood": "surprised",
+  "at": 32.43
+ },
+ {
+  "text": "Kuh-night.",
+  "mood": "proud",
+  "at": 36.47
+ },
+ {
+  "text": "Now all together.",
+  "mood": "excited",
+  "at": 37.75
+ },
+ {
+  "text": "Knight.",
+  "mood": "playful",
+  "at": 39.1
+ },
+ {
+  "text": "Knee.",
+  "mood": "playful",
+  "at": 40.08
+ },
+ {
+  "text": "Knock.",
+  "mood": "playful",
+  "at": 40.99
+ },
+ {
+  "text": "Know.",
+  "mood": "excited",
+  "at": 41.98
+ },
+ {
+  "text": "Congratulations! You *found* the *silent* K.",
+  "mood": "proud",
+  "at": 42.9
+ },
+ {
+  "text": "Quick quiz. Which one has a *silent* K?",
+  "mood": "curious",
+  "at": 46.27
+ },
+ {
+  "text": "Kite... or *knot?*",
+  "mood": "curious",
+  "at": 48.93
+ },
+ {
+  "text": "*Knot!* In kite, you can hear the K.",
+  "mood": "excited",
+  "at": 52.83
+ },
+ {
+  "text": "Uh-oh... the K is *tiptoeing* away.",
+  "mood": "worried",
+  "at": 55.63
+ },
+ {
+  "text": "Good night, knight.",
+  "mood": "sleepy",
+  "at": 58.56
+ }
+]
