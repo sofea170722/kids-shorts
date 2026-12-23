@@ -1,0 +1,90 @@
+[
+ {
+  "text": "You have a big pile of socks.",
+  "at": 0.3
+ },
+ {
+  "text": "And you want to know... how many?",
+  "at": 2.27
+ },
+ {
+  "text": "So you count them. One. Two. Three. Four...",
+  "at": 4.4
+ },
+ {
+  "text": "But then the cat runs past. And you lose your place.",
+  "at": 7.48
+ },
+ {
+  "text": "So you look for two that match.",
+  "at": 10.81
+ },
+ {
+  "text": "Two socks. That's one pair.",
+  "at": 12.71
+ },
+ {
+  "text": "But the cat comes back.",
+  "at": 14.98
+ },
+ {
+  "text": "So you hang the pairs up high.",
+  "at": 16.81
+ },
+ {
+  "text": "And now you jump. Two. Four. Six. Eight. Ten.",
+  "at": 18.78
+ },
+ {
+  "text": "That's called counting by twos.",
+  "at": 22.35
+ },
+ {
+  "text": "But the pile isn't empty.",
+  "at": 24.67
+ },
+ {
+  "text": "So you keep jumping. Twelve. Fourteen. Sixteen. Eighteen. Twenty.",
+  "at": 26.55
+ },
+ {
+  "text": "But one sock is all alone.",
+  "at": 31.79
+ },
+ {
+  "text": "So that makes twenty... and one more. Twenty-one.",
+  "at": 33.69
+ },
+ {
+  "text": "When one is left over, the number is odd.",
+  "at": 37.2
+ },
+ {
+  "text": "When everyone has a partner, it's even.",
+  "at": 39.94
+ },
+ {
+  "text": "Now all together. Match them, hang them, jump by twos.",
+  "at": 42.61
+ },
+ {
+  "text": "Congratulations! You just counted by twos.",
+  "at": 46.39
+ },
+ {
+  "text": "Quick quiz. The missing sock is on Ollie's head!",
+  "at": 49.85
+ },
+ {
+  "text": "So what comes after twenty?",
+  "at": 52.9
+ },
+ {
+  "text": "Twenty-two! Now every sock has a partner.",
+  "at": 57.0
+ },
+ {
+  "text": "Uh-oh... here comes the cat.",
+  "at": 60.08
+ }
+]
