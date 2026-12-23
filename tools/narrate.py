@@ -2,7 +2,7 @@
 Usage: python3 narrate.py lines.json out.wav total_seconds [voice] [speed]
 lines.json: [{"text": "But the sky goes *dark*.", "at": 0.3, "mood": "worried"}, ...]
   mood (optional): one of MOODS below. *stars* around a word stress it. "strength" (optional, default 1) scales the feeling of that line;
-  the environment variable EXPRESSION scales the whole script. Same voice always; only melody, pace and loudness change.
+  the environment variable EXPRESSION scales the whole script (default 1.6, the strong version the owner chose on 2026-12-24). Same voice always; only melody, pace and loudness change.
 Prints each line's start and end so captions can be checked."""
 import os, sys, json, numpy as np, soundfile as sf
 from kokoro_onnx import Kokoro
@@ -31,7 +31,7 @@ MOODS = {
     'secret':    (-0.8, 0.90, 0.88, -4.0, -0.5),
     'sleepy':    (-1.6, 0.75, 0.82, -3.0, -1.5),
 }
-EXPRESSION = float(os.environ.get('EXPRESSION', 1))
+EXPRESSION = float(os.environ.get('EXPRESSION', 1.6))
 def express(a, mood, strength, words, stressed):
     """Reshape the melody of one spoken line (Praat overlap-add, keeps the voice itself). Returns audio and a function old time -> new time."""
     import parselmouth
