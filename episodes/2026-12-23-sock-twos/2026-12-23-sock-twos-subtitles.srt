@@ -1,0 +1,87 @@
+1
+00:00:00,400 --> 00:00:02,118
+You have a big pile of socks.
+
+2
+00:00:02,318 --> 00:00:04,195
+And you want to know... how many?
+
+3
+00:00:04,400 --> 00:00:07,084
+So you count them. One. Two. Three. Four...
+
+4
+00:00:07,480 --> 00:00:10,411
+But then the cat runs past. And you lose your place.
+
+5
+00:00:10,810 --> 00:00:12,513
+So you look for two that match.
+
+6
+00:00:12,713 --> 00:00:14,533
+Two socks. That's one pair.
+
+7
+00:00:14,980 --> 00:00:16,406
+But the cat comes back.
+
+8
+00:00:16,810 --> 00:00:18,483
+So you hang the pairs up high.
+
+9
+00:00:18,780 --> 00:00:22,046
+And now you jump. Two. Four. Six. Eight. Ten.
+
+10
+00:00:22,350 --> 00:00:24,221
+That's called counting by twos.
+
+11
+00:00:24,670 --> 00:00:26,301
+But the pile isn't empty.
+
+12
+00:00:26,550 --> 00:00:31,336
+So you keep jumping. Twelve. Fourteen. Sixteen. Eighteen. Twenty.
+
+13
+00:00:31,790 --> 00:00:33,439
+But one sock is all alone.
+
+14
+00:00:33,690 --> 00:00:36,803
+So that makes twenty... and one more. Twenty-one.
+
+15
+00:00:37,200 --> 00:00:39,688
+When one is left over, the number is odd.
+
+16
+00:00:39,940 --> 00:00:42,215
+When everyone has a partner, it's even.
+
+17
+00:00:42,610 --> 00:00:46,144
+Now all together. Match them, hang them, jump by twos.
+
+18
+00:00:46,390 --> 00:00:49,450
+Congratulations! You just counted by twos.
+
+19
+00:00:49,850 --> 00:00:52,650
+Quick quiz. The missing sock is on Ollie's head!
+
+20
+00:00:52,900 --> 00:00:54,597
+So what comes after twenty?
+
+21
+00:00:57,000 --> 00:00:59,678
+Twenty-two! Now every sock has a partner.
+
+22
+00:01:00,080 --> 00:01:01,800
+Uh-oh... here comes the cat.
