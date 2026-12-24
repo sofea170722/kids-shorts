@@ -4,33 +4,41 @@
  "min_minutes": 10,
  "intro": [
   {
-   "text": "Three hearts. A letter that says nothing. And a nap that lasts for *months.*",
+   "text": "Three hearts. A hungry bear. And a nap that lasts for *months.*",
    "mood": "curious"
   },
   {
-   "text": "Which one is *true?*",
+   "text": "This is a quiz. Kids... against *grown-ups.*",
+   "mood": "playful"
+  },
+  {
+   "text": "The losers wash the *dishes.*",
    "mood": "secret"
   },
   {
-   "text": "All of them! Come and see.",
+   "text": "Ready? Let's *go!*",
    "mood": "excited"
   }
  ],
  "outro": [
   {
-   "text": "What a week! Now it's *your* turn.",
-   "mood": "excited"
+   "text": "So... who *won?*",
+   "mood": "curious"
   },
   {
-   "text": "Pick your favourite fact, and tell it to someone you love.",
+   "text": "If it was the kids... grown-ups, the *sponge* is over there.",
    "mood": "playful"
   },
   {
-   "text": "See you next week!",
+   "text": "If it was the grown-ups... well. Nobody has to *know.*",
+   "mood": "secret"
+  },
+  {
+   "text": "Tell your favourite fact to someone you love. See you next *week!*",
    "mood": "excited"
   }
  ],
- "note": "Still to add: Sunday's Short, with a link line and at least one quiz round. Then build; the tool stops if it is under 10 minutes.",
+ "note": "All eight Shorts are in. Release Sunday 2026-12-27 10:00 am MYT.",
  "items": [
   {
    "video": "videos/2026-12-20-octopus.mp4",
@@ -41,7 +49,7 @@
      "mood": "neutral"
     },
     {
-     "text": "But I know an animal with *three.* And it looks a lot like me!",
+     "text": "I know an animal with *three.* It is very handsome... and it looks a lot like *me.*",
      "mood": "playful"
     }
    ],
@@ -68,6 +76,10 @@
       {
        "text": "Octopus blood uses copper. Your blood uses iron, and that makes it red.",
        "mood": "neutral"
+      },
+      {
+       "text": "Did a grown-up say red? *Oh dear.*",
+       "mood": "playful"
       }
      ]
     },
@@ -103,11 +115,11 @@
    "card": "Why is the sky blue?",
    "link": [
     {
-     "text": "Look up on a sunny day. Blue, blue, blue!",
+     "text": "Look up on a sunny day. Blue, blue, *blue!*",
      "mood": "playful"
     },
     {
-     "text": "But why not *green?*",
+     "text": "But why not *green?* Grown-ups... no looking at your phone.",
      "mood": "curious"
     }
    ],
@@ -122,7 +134,7 @@
      "answer": 2,
      "q": [
       {
-       "text": "Which colour of light bounces off the air the *most?*",
+       "text": "Red, yellow, or blue? Which one bounces off the air the *most?*",
        "mood": "curious"
       }
      ],
@@ -148,7 +160,7 @@
      "mood": "curious"
     },
     {
-     "text": "This little animal can sleep for *months.*",
+     "text": "This little animal sleeps for *months.* And nobody shouts, get up!",
      "mood": "secret"
     }
    ],
@@ -173,8 +185,12 @@
        "mood": "playful"
       },
       {
-       "text": "It keeps the snail from drying out. Yucky... but very clever.",
+       "text": "It keeps the snail from drying out.",
        "mood": "neutral"
+      },
+      {
+       "text": "Please don't try that with your bedroom *door.*",
+       "mood": "secret"
       }
      ]
     }
@@ -189,8 +205,8 @@
      "mood": "worried"
     },
     {
-     "text": "How can you count them *fast?*",
-     "mood": "curious"
+     "text": "I am not saying *who.* But count them... *fast.*",
+     "mood": "secret"
     }
    ],
    "quiz": [
@@ -240,6 +256,10 @@
       {
        "text": "Three pairs, and one left over. Seven is odd.",
        "mood": "neutral"
+      },
+      {
+       "text": "The other sock? Nobody knows. Nobody *ever* knows.",
+       "mood": "secret"
       }
      ]
     }
@@ -254,8 +274,8 @@
      "mood": "secret"
     },
     {
-     "text": "They sit in a word... and say *nothing.*",
-     "mood": "secret"
+     "text": "They sit in a word... and say *nothing.* Like a grown-up who does not know the *answer.*",
+     "mood": "playful"
     }
    ],
    "quiz": [
@@ -281,6 +301,10 @@
       {
        "text": "You write the K, but you only say, nee.",
        "mood": "neutral"
+      },
+      {
+       "text": "The K is just there for the *ride.*",
+       "mood": "playful"
       }
      ]
     }
@@ -295,7 +319,7 @@
      "mood": "playful"
     },
     {
-     "text": "Get ready to choose... and don't answer too *fast.*",
+     "text": "Grown-ups... this is where you start to *lose.*",
      "mood": "secret"
     }
    ],
@@ -321,6 +345,10 @@
       {
        "text": "One feather is so light that you need a giant pile to make one kilo.",
        "mood": "neutral"
+      },
+      {
+       "text": "Good luck finding your *bed* under that.",
+       "mood": "playful"
       }
      ]
     }
@@ -386,6 +414,71 @@
       },
       {
        "text": "He is not even sorry.",
+       "mood": "secret"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-27-ice-spill.mp4",
+   "card": "Does the full glass spill?",
+   "link": [
+    {
+     "text": "Last one! Grown-ups, this is your big *chance.*",
+     "mood": "excited"
+    },
+    {
+     "text": "One glass. Some ice. And a penguin I do not *trust.*",
+     "mood": "secret"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "The ice melts in a full glass. What happens?",
+     "options": [
+      "It spills over",
+      "It does not spill"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "The ice melts in a full glass of water. What *happens?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "It does *not* spill!",
+       "mood": "excited"
+      },
+      {
+       "text": "Ice is water that puffed up. When it melts, it shrinks back and fits.",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "show": "So what DID make it spill?",
+     "options": [
+      "The ice",
+      "The umbrella",
+      "The penguin"
+     ],
+     "answer": 2,
+     "q": [
+      {
+       "text": "But the glass *did* spill in the end. Who did it?",
+       "mood": "playful"
+      }
+     ],
+     "a": [
+      {
+       "text": "The *penguin!*",
+       "mood": "excited"
+      },
+      {
+       "text": "He says he is sorry. He is *not.*",
        "mood": "secret"
       }
      ]
