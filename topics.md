@@ -24,7 +24,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 - ~~Octopus has 3 hearts and blue blood~~
 - ~~A snail can sleep for days~~ (used as: a snail can nap for months)
 - Why do cats purr?
-- How do bees make honey?
+- ~~How do bees make honey?~~ (2026-12-26)
 - Why are flamingos pink? (their food)
 - Giraffes have the same number of neck bones as us (7)
 - Hornbills of Malaysia — why the big helmet?
@@ -49,6 +49,6 @@ Each topic must be checked against a reliable source before use. Strike through 
 
 ## Quick quiz (Friday)
 - Guess the animal from 3 clues
-- Which is heavier: a kilo of feathers or a kilo of rocks?
+- ~~Which is heavier: a kilo of feathers or a kilo of rocks?~~ (2026-12-25)
 - Count the shapes
 - Spot the odd one out

@@ -7,3 +7,6 @@
 | 2026-12-22 | Animals | A snail can nap for months | https://youtube.com/shorts/PukGQ_o4P9Q (Reel skipped) |
 | 2026-12-23 | Maths | Count by 2s with socks | https://youtube.com/shorts/PQU4FIDo8M8 |
 | 2026-12-24 | Words | Silent K: knight, knee, knock, know (voice 3 version; replaced eOvmc3yDRQg, now private) | https://youtube.com/shorts/aXY6EcFKIyQ |
+| 2026-12-25 | Quiz | Heavier: a kilo of feathers or rocks? (v2, scheduled) | https://youtube.com/shorts/A7leh-ExRgE |
+| 2026-12-26 | Animals | Twelve bees make one teaspoon of honey (scheduled) | https://youtube.com/shorts/88ZYc1RevU4 |
+| 2026-12-27 | Science | Ice melts in a full glass: no spill (scheduled) | https://youtube.com/shorts/z7VVlAQfyl4 |
