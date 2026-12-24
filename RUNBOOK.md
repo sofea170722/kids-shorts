@@ -13,6 +13,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
    - Objects on layer 1 get no outline (blush, painted-on spots); layer 2 is drawn on top of everything (signs). Cut objects open to show the inside; use `arrow` for pushes and pulls.
    - Acting: a small wind-up before each move, overshoot and settle after it, Ollie's eyes always on what matters. Time every action to the word it belongs to (`python3 tools/narrate.py` writes the word times next to the wav as .json).
    - `update(t)` must depend only on t (seeded `rng`, no Math.random). Keep the top (y 230-430 of 1920) clear for captions, the main object in the middle, and nothing important at the left or right edge or hidden behind a sign.
+   - Watermark: `main3d` draws a small "KidsStories4u" at the bottom left of every frame (owner's request, 2026-12-24). Keep that corner (x 0-370, y 1665-1725 of 1920) free of signs and important action, and check it in the stills.
    - Captions: `story_captions(c, t)` in render.py follows the voice word by word; add `pill`/`countdown` only for the quiz.
    - Stills: `W3D=540 node tools/render3d.js <episode dir> still <prefix> t1 t2 ...`; check at least one still per line of narration.
    - Build: `W3D=900 sh tools/build.sh <episode dir>` in the background with nohup and check on it; it takes about 1 s per frame (25-30 minutes for 55 s), longer than one command may run. If time is short use W3D=720.

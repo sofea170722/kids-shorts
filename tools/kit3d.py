@@ -37,11 +37,16 @@ def story_captions(ctx, t, y=330, size=92, hi='#FFD93B', until=None):
                 text(ctx, g[i][0], cx, y + (0.35 * size + ex[i][1] + ex[i][3] / 2) * k, size * k, fill=hi if on else '#FFFFFF', pop=b * (0.85 + 0.15 * clamp((t - g[0][1] + 0.05) / 0.12)))
             return
 
+def watermark(ctx, label='KidsStories4u', x=44, y=1712, size=40, alpha=0.72):
+    """Small channel name in the bottom-left corner (owner's request, 2026-12-24).."""
+    ctx.save(); ctx.select_font_face('Poppins', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD); ctx.set_font_size(size); ctx.push_group(); ctx.move_to(x, y); ctx.text_path(label)
+    ctx.set_line_join(cairo.LINE_JOIN_ROUND); ctx.set_line_width(size * 0.2); ctx.set_source_rgb(*hexc('#1A1446')[:3]); ctx.stroke_preserve(); ctx.set_source_rgb(1, 1, 1); ctx.fill(); ctx.pop_group_to_source(); ctx.paint_with_alpha(alpha); ctx.restore()
+
 def main3d(captions, argv, layer='layer3d.mp4', out='video.mp4'):
     if len(argv) > 1 and argv[1] == 'still':
         for ts in argv[2:]:
             im = np.array(Image.open(f'layer_{ts}.jpg').convert('RGBA').resize((W, H), Image.LANCZOS))[..., [2, 1, 0, 3]].copy()
-            s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H, data=memoryview(im).cast('B')); captions(cairo.Context(s), float(ts)); s.write_to_png(f'still_{ts}.png')
+            s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H, data=memoryview(im).cast('B')); c = cairo.Context(s); captions(c, float(ts)); watermark(c); s.write_to_png(f'still_{ts}.png')
         return
     rd = subprocess.Popen(['ffmpeg', '-loglevel', 'error', '-i', layer, '-vf', f'scale={W}:{H}:flags=lanczos', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-'], stdout=subprocess.PIPE)
     wr = subprocess.Popen(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'rawvideo', '-pix_fmt', 'bgra', '-s', f'{W}x{H}', '-r', str(FPS), '-i', '-', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', out], stdin=subprocess.PIPE)
@@ -53,6 +58,6 @@ def main3d(captions, argv, layer='layer3d.mp4', out='video.mp4'):
             if not k: break
             n += k
         if n < len(buf): break
-        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H, data=buf); captions(cairo.Context(s), i / FPS); s.flush(); wr.stdin.write(buf); i += 1
+        s = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H, data=buf); c = cairo.Context(s); captions(c, i / FPS); watermark(c); s.flush(); wr.stdin.write(buf); i += 1
     wr.stdin.close()
     if wr.wait() or rd.wait() or not i: raise SystemExit('3D caption pass failed')
