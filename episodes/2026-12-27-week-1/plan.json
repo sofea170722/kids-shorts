@@ -30,7 +30,7 @@
    "mood": "excited"
   }
  ],
- "note": "Still to add on Saturday 2026-12-26: the Saturday and Sunday Shorts, each with a link line and at least one quiz round. Then build; the tool stops if it is under 10 minutes.",
+ "note": "Still to add: Sunday's Short, with a link line and at least one quiz round. Then build; the tool stops if it is under 10 minutes.",
  "items": [
   {
    "video": "videos/2026-12-20-octopus.mp4",
@@ -321,6 +321,72 @@
       {
        "text": "One feather is so light that you need a giant pile to make one kilo.",
        "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-26-twelve-bees.mp4",
+   "card": "Twelve bees, one spoon",
+   "link": [
+    {
+     "text": "Do you like honey?",
+     "mood": "playful"
+    },
+    {
+     "text": "So does somebody else. Watch your *spoon.*",
+     "mood": "secret"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "How many bees make one spoon of honey?",
+     "options": [
+      "One",
+      "Two",
+      "Twelve"
+     ],
+     "answer": 2,
+     "q": [
+      {
+       "text": "How many bees make one little spoon of *honey?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "*Twelve!*",
+       "mood": "excited"
+      },
+      {
+       "text": "One bee makes only a tiny drop in her whole life.",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "show": "Who ate all the honey?",
+     "options": [
+      "The cat",
+      "The bear",
+      "Ollie"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "And who ate it *all?*",
+       "mood": "playful"
+      }
+     ],
+     "a": [
+      {
+       "text": "The *bear!*",
+       "mood": "excited"
+      },
+      {
+       "text": "He is not even sorry.",
+       "mood": "secret"
       }
      ]
     }
