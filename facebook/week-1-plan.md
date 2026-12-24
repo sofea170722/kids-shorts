@@ -18,10 +18,13 @@ I could not open Meta's own help pages from here. This comes from search results
 **The risk for this page.** Sources disagree on how far the children's content rule goes. One report says it covers several of Meta's earning products. Another guide says it covers only Stars and Subscriptions. Speaking to parents makes the page a better fit, but it does not guarantee approval. Look at your page's monetization status before you spend money or many hours on Facebook.
 
 **What the page needs now**
-1. Category "Education" or "Parenting", not a children's category.
-2. Page description: "Quick answers to the questions your kids ask. For parents of curious 6 to 9 year olds."
+1. Category: now "Personal blog". Change it to an education category.
+2. Description: now "for curious kids... ages 6-9", which tells Meta the page is for children. Change it to: "Quick answers to the questions your kids ask. For parents of curious 6 to 9 year olds."
 3. Original videos only, posted steadily.
 4. A payout account, once Facebook offers one.
+5. Followers: the page has 0 today, so earnings from views are a long-term goal.
+
+**You already have a faster way to earn:** your Payhip shop. Parents can buy the printable ocean pages today, with no invitation from Meta. Post a printable about once a week, next to a reel on the same topic.
 
 ## 2. Niche
 
@@ -44,21 +47,37 @@ Why this one: your tools already make it, one video can serve both YouTube and F
 
 ## 3. Repost: your existing videos
 
-You sent no Instagram or TikTok videos, so I looked at your YouTube Shorts. They had 33, 27, 22, 8 and 6 views on 24 December. The older ones simply had longer to collect views, so **these numbers cannot show which is best**. I judged them on how well they suit parents.
+Views read on 24 December 2026, about 11:30 am Malaysia time.
 
-| Video | Fit | What to change |
+| Video | Instagram | TikTok | YouTube | Facebook | Total |
+|---|---|---|---|---|---|
+| **Count socks by 2s** | **2,098** | **499** | 8 | 16 | **2,621** |
+| Blue sky | 69 | 412 | 27 | not posted | 508 |
+| Snail nap | 107 | 353 | 22 | not posted | 482 |
+| Octopus, 3 hearts | 137 | 274 | 33 | 30 | 474 |
+| Silent K | 164 | 55 | 6 | 26 | 251 |
+
+**What this says**
+- **Socks is the clear leader**, first on both Instagram and TikTok, with 41 likes on Instagram. It is also your longest video (63 s).
+- **Blue sky gets the warmest reaction on TikTok:** 23 likes and 5 saves from 412 views, about 6 likes per 100 views. Socks got about 3 per 100 there.
+- **Silent K is too new to judge.** Its TikTok had been up for about an hour.
+- Four of the five videos have small numbers, and one big result can be luck. Making a second household maths story is the way to find out.
+
+| Video | Facebook fit | What to change |
 |---|---|---|
-| Octopus, 3 hearts (35 s) | Strong | New opening text. Keep the quiz. Remove "The octopus wins" and end on the parent question. |
-| Snail nap (39 s) | Strong | Open on "sleeps for months". Cut "Hey friends!" and the high five. |
-| Blue sky (39 s) | Strong | Use the 3D version. Cut "Hey friends!" and the high five. Move the Moon question up as the hook. |
-| Silent K (61 s) | Good | Use the new expressive-voice version. Cut to about 40 s: remove the "all together" replay. |
-| Count socks by 2s (63 s) | Weakest | A lesson for children, so frame it as a tip for parents. Cut to about 40 s: keep the pile, the pairs, the jumps by two and the odd sock. |
+| Socks | Best | Only add the new opening text for parents. **Keep the full length**, because it works as it is. |
+| Blue sky | Strong, new to the page | Use the 3D version. Cut "Hey friends!" and the high five. Move the Moon question up. |
+| Snail nap | Strong, new to the page | Open on "sleeps for months". Cut "Hey friends!" and the high five. |
+| Octopus | Good, already on the page | New opening text. Remove "The octopus wins" and end on the parent question. |
+| Silent K | Good, already on the page | Use the expressive-voice version. Cut to about 40 s: remove the "all together" replay. |
 
-For all five: use the original files in `videos/`, never a copy downloaded from another app, and check that captions clear Facebook's buttons.
+Socks, octopus and silent K are already on the Facebook page, so post only the changed versions, never the same file again. Always start from the original files in `videos/`, not a copy downloaded from another app.
+
+**Also fix on Facebook:** old captions say "#Shorts" and "link in bio", which mean nothing there. The new captions leave them out.
 
 ## 4. Style
 
-- **Length:** 25 to 45 seconds. One study of 5,136 reels found those under 15 seconds got 26% fewer views. The upper limit is my judgement.
+- **Length:** 25 to 45 seconds. One study of 5,136 reels found those under 15 seconds got 26% fewer views. The upper limit is my judgement, and your 63-second socks reel is your most watched, so let a good story run to 60 seconds.
 - **Hook:** the parent's situation on screen in the first 2 seconds, with movement already happening. No greeting.
 - **Pattern:** question > wrong guess > answer > one thing to try or ask at home.
 - **Caption:** one or two short lines, then up to 3 hashtags. The caption adds something the video did not say.
@@ -75,27 +94,27 @@ I have not included examples from big pages: I cannot open Facebook from here, a
 
 ### Monday 28 December
 
-**1. 12:30 pm. Octopus hearts (re-cut)**
+**1. 12:30 pm. What colour is the Moon's sky? (re-cut of blue sky)**
 
 On screen:
-1. Ask your kid tonight: which animal has 3 HEARTS?
-2. An octopus!
-3. 2 hearts for the gills
-4. 1 heart for the body
-5. And its blood is BLUE
-6. When it swims, the body heart stops
-7. So it often crawls instead
-8. Did your kid guess it?
+1. "Why is the sky blue?" The 30-second answer:
+2. Sunlight hides ALL the rainbow colours
+3. Air bounces BLUE around the most
+4. So blue comes from everywhere
+5. At sunset, light crosses more air
+6. The blue is bounced away: hello, orange
+7. The Moon has no air. Its sky?
+8. BLACK. Even in the daytime.
 
 Caption:
 ```
-Dinner table question for tonight: which animal has three hearts?
-The blue blood is the part that gets them. It carries oxygen with copper, where ours uses iron.
-#ParentingLife #FunFacts #CuriousKids
+The question every parent gets, and an answer you can remember.
+Bonus question for them: what colour is the sky on the Moon?
+#CuriousKids #ParentingLife #ScienceAtHome
 ```
 First comment:
 ```
-What did your child guess first?
+What did you tell your child the first time they asked this?
 ```
 
 **2. 8:30 pm. How far away is the storm? (new)**
@@ -262,27 +281,27 @@ How many trips around the Sun has your little one made?
 
 ### Friday 1 January
 
-**9. 12:30 pm. What colour is the Moon's sky? (re-cut of blue sky)**
+**9. 12:30 pm. Octopus hearts (re-cut)**
 
 On screen:
-1. "Why is the sky blue?" The 30-second answer:
-2. Sunlight hides ALL the rainbow colours
-3. Air bounces BLUE around the most
-4. So blue comes from everywhere
-5. At sunset, light crosses more air
-6. The blue is bounced away: hello, orange
-7. The Moon has no air. Its sky?
-8. BLACK. Even in the daytime.
+1. Ask your kid tonight: which animal has 3 HEARTS?
+2. An octopus!
+3. 2 hearts for the gills
+4. 1 heart for the body
+5. And its blood is BLUE
+6. When it swims, the body heart stops
+7. So it often crawls instead
+8. Did your kid guess it?
 
 Caption:
 ```
-The question every parent gets, and an answer you can remember.
-Bonus question for them: what colour is the sky on the Moon?
-#CuriousKids #ParentingLife #ScienceAtHome
+Dinner table question for tonight: which animal has three hearts?
+The blue blood is the part that gets them. It carries oxygen with copper, where ours uses iron.
+#ParentingLife #FunFacts #CuriousKids
 ```
 First comment:
 ```
-What did you tell your child the first time they asked this?
+What did your child guess first?
 ```
 
 **10. 8:30 pm. Giraffe neck bones (new)**
@@ -405,7 +424,7 @@ What is the best bedtime question your child has ever asked you?
 
 **12:30 pm and 8:30 pm, Malaysia time, every day.** Lunch break, and after the children are in bed. I found no data on Malaysian parents, and the big studies disagree with each other, so treat this as a test. After 2 weeks, compare the two slots and move the weaker one.
 
-**If you connect Facebook to me,** I can schedule each finished reel once you approve it. Add the first comments by hand after each reel goes live.
+**Facebook is connected.** I can schedule each finished reel once you approve it. Add the first comments by hand after each reel goes live.
 
 **To do it yourself in Meta Business Suite** (button names may differ slightly):
 1. Open business.facebook.com and choose KidsStories4u.
