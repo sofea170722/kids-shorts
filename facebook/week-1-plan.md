@@ -96,15 +96,17 @@ I have not included examples from big pages: I cannot open Facebook from here, a
 
 **1. 12:30 pm. What colour is the Moon's sky? (re-cut of blue sky)**
 
+Made: `videos/2026-12-28-fb-blue-sky.mp4` (37 s), waiting for approval.
+
 On screen:
-1. "Why is the sky blue?" The 30-second answer:
-2. Sunlight hides ALL the rainbow colours
-3. Air bounces BLUE around the most
-4. So blue comes from everywhere
-5. At sunset, light crosses more air
-6. The blue is bounced away: hello, orange
-7. The Moon has no air. Its sky?
-8. BLACK. Even in the daytime.
+1. "Why is the sky blue?" An answer your kids will love
+2. Sunlight looks white. But it hides all the rainbow colours.
+3. Air is full of tiny, tiny bits. And they bounce blue light the most.
+4. So blue comes at you from everywhere.
+5. But at sunset, light crosses more air. The blue gets bounced away. Hello, orange!
+6. Now ask them one. The Moon has no air. What colour is its sky?
+7. 3, 2, 1... BLACK! Even in the daytime.
+8. So... what will they ask next?
 
 Caption:
 ```
