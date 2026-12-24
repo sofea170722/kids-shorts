@@ -76,7 +76,7 @@ def quiz(name, q, k):
             y = y0 + j * 145; right = j == q['answer']; done = t > t2; col = '#1FA85B' if done and right else '#2F6BFF'; al = 0.3 if done and not right else 1
             pop = P(t, 0.6 + 0.25 * j) * (1.08 if done and right else 1); pill(c, X, y, 760, 118, col, alpha=al, pop=pop); text(c, o, X, y, 70, pop=pop, alpha=al, maxw=700)
         if t1 <= t < t2:
-            r = (t - t1) / THINK; cx, cy = 1790, 150; c.arc(cx, cy, 78, 0, 6.2832); c.set_source_rgb(1, 1, 1); c.fill(); c.arc(cx, cy, 78, -1.5708, -1.5708 + 6.2832 * (1 - r)); c.set_line_width(16); c.set_source_rgb(*hexc('#FF8A1E')[:3]); c.stroke(); text(c, str(THINK - int(t - t1)), cx, cy, 84, fill='#1A1446', stroke='#FFFFFF')
+            r = (t - t1) / THINK; cx, cy = 170, 150; c.arc(cx, cy, 78, 0, 6.2832); c.set_source_rgb(1, 1, 1); c.fill(); c.arc(cx, cy, 78, -1.5708, -1.5708 + 6.2832 * (1 - r)); c.set_line_width(16); c.set_source_rgb(*hexc('#FF8A1E')[:3]); c.stroke(); text(c, str(THINK - int(t - t1)), cx, cy, 84, fill='#1A1446', stroke='#FFFFFF')
     scene(name, [('talk', 0, t1), ('think', 0, THINK), ('cheer', 0, D - t2)], D, draw, [['pop', 0.6 + 0.25 * j] for j in range(len(opts))] + [['tick', t1 + j] for j in range(THINK)] + [['ding', t2]], name + '.wav')
 
 if not PART: mark('Intro'); talk('intro', plan['intro'], 'KidsStories4u', plan['title'])
