@@ -62,6 +62,8 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
 
 ## Sundays: weekly compilation (long-form, for watch hours and TV viewing)
+**Before starting, look under "Compilations" in log.md: if the coming Sunday is already there, do not make it again. (Sunday 2026-12-27 is done, approved and scheduled.)**
+GitHub refuses files over 100 MB: if the result is bigger, re-encode with `-c:v libx264 -preset medium -tune animation -crf 27 -c:a copy` (185 MB became 91 MB, still sharp).
 Besides the daily Short, on Sundays also build "Ollie's Week of Fun Facts #N" (N = number of compilations in log.md + 1):
 1. Take the Shorts uploaded in the last 7 days (from log.md; at least 4, else skip this week and say so).
 2. Write plan.json (format: top of tools/compile.py; example: episodes/2026-12-27-week-1/plan.json) in episodes/YYYY-MM-DD-week-N/: an intro that opens on the week's best questions (no greeting), link lines and at least one "Who remembers?" quiz per Short, and a friendly outro. The result must be at least 10:00 long; the tool stops if it is not.

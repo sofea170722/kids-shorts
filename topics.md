@@ -15,7 +15,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 - Why do we see lightning before we hear thunder?
 - Why does ice float?
 - How do rainbows form?
-- Why do magnets stick to the fridge?
+- ~~Why do magnets stick to the fridge?~~ (2026-12-28, as: does a magnet stick to all metal?)
 - Where does the Sun go at night? (Earth spins)
 - Why do we have seasons? (tilt — keep simple)
 - How do plants drink water?

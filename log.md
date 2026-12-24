@@ -10,3 +10,10 @@
 | 2026-12-25 | Quiz | Heavier: a kilo of feathers or rocks? (v2, scheduled) | https://youtube.com/shorts/A7leh-ExRgE |
 | 2026-12-26 | Animals | Twelve bees make one teaspoon of honey (scheduled) | https://youtube.com/shorts/88ZYc1RevU4 |
 | 2026-12-27 | Science | Ice melts in a full glass: no spill (scheduled) | https://youtube.com/shorts/z7VVlAQfyl4 |
+| 2026-12-28 | Science | Magnets stick to iron and steel, not gold or foil (scheduled) | https://youtube.com/shorts/8z5PVXozbi0 |
+
+## Compilations
+
+| Date | Title | Length | YouTube |
+|---|---|---|---|
+| 2026-12-27 | Kids vs Grown-Ups QUIZ! Ollie's Week of Fun Facts #1 (scheduled 10:00 am) | 11:02 | https://youtu.be/bMLq2Ls6Z_4 |
