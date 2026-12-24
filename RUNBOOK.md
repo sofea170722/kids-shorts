@@ -1,5 +1,7 @@
 # Daily Short — runbook
 
+**Read STYLE.md first (owner's choice, 2026-12-24). It sets the style of every daily video and the 10-minute weekend video, and wins where it differs from this file.**
+
 Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for Kids, ages 6–9, English.
 
 **Schedule (owner's choice, 2026-12-23): each Short is made the afternoon BEFORE its release day and goes public at 9:00 am Malaysia time.** The run starts about 4:10 pm, just after YouTube's daily upload limit resets (midnight Pacific = 4 pm Malaysia, 3 pm from mid-March to early November). "Release day" below means tomorrow; use it for the theme, the folder date and the log.
@@ -62,7 +64,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 ## Sundays: weekly compilation (long-form, for watch hours and TV viewing)
 Besides the daily Short, on Sundays also build "Ollie's Week of Fun Facts #N" (N = number of compilations in log.md + 1):
 1. Take the Shorts uploaded in the last 7 days (from log.md; at least 4, else skip this week and say so).
-2. Write plan.json (see tools/compile.py): a warm intro naming 2–3 of the week's highlights, one narrated "link" line per Short that teases it as a question ("Next... can YOU guess which bird is pink?"), and a friendly outro. Put it in episodes/YYYY-MM-DD-week-N/plan.json.
+2. Write plan.json (format: top of tools/compile.py; example: episodes/2026-12-27-week-1/plan.json) in episodes/YYYY-MM-DD-week-N/: an intro that opens on the week's best questions (no greeting), link lines and at least one "Who remembers?" quiz per Short, and a friendly outro. The result must be at least 10:00 long; the tool stops if it is not.
 3. `python3 tools/compile.py episodes/YYYY-MM-DD-week-N/plan.json videos/YYYY-MM-DD-week-N.mp4`, look at a few frames, commit and push.
 4. Title: "Ollie's Week of Fun Facts #N 🐙 | <2-3 topics> | Learning Videos for Kids". Description: "Your child will learn: ..." with one line per fact, timestamps (00:00 Intro, then each card's start), "A new fun fact every day on KidsStories4u!", then hashtags per the rules (no #Shorts; use #KidsLearning #EducationalVideosForKids #FunFactsForKids + theme/topic tags).
 5. Send it to the owner together with the day's Short and ask for approval of each separately. After a yes, upload it like a Short (same settings, category 27, made_for_kids true, public), add it to every playlist whose theme it contains, and log it in log.md under "Compilations".
