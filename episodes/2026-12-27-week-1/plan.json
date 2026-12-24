@@ -1,0 +1,330 @@
+{
+ "title": "Ollie's Week of Fun Facts #1",
+ "seed": 7,
+ "min_minutes": 10,
+ "intro": [
+  {
+   "text": "Three hearts. A letter that says nothing. And a nap that lasts for *months.*",
+   "mood": "curious"
+  },
+  {
+   "text": "Which one is *true?*",
+   "mood": "secret"
+  },
+  {
+   "text": "All of them! Come and see.",
+   "mood": "excited"
+  }
+ ],
+ "outro": [
+  {
+   "text": "What a week! Now it's *your* turn.",
+   "mood": "excited"
+  },
+  {
+   "text": "Pick your favourite fact, and tell it to someone you love.",
+   "mood": "playful"
+  },
+  {
+   "text": "See you next week!",
+   "mood": "excited"
+  }
+ ],
+ "note": "Still to add on Saturday 2026-12-26: the Saturday and Sunday Shorts, each with a link line and at least one quiz round. Then build; the tool stops if it is under 10 minutes.",
+ "items": [
+  {
+   "video": "videos/2026-12-20-octopus.mp4",
+   "card": "The animal with three hearts",
+   "link": [
+    {
+     "text": "You have one heart.",
+     "mood": "neutral"
+    },
+    {
+     "text": "But I know an animal with *three.* And it looks a lot like me!",
+     "mood": "playful"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "What colour is octopus blood?",
+     "options": [
+      "Red",
+      "Blue",
+      "Green"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "Who remembers? What *colour* is octopus blood?",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "*Blue!*",
+       "mood": "excited"
+      },
+      {
+       "text": "Octopus blood uses copper. Your blood uses iron, and that makes it red.",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "show": "What happens to its body heart when it swims?",
+     "options": [
+      "It gets faster",
+      "It stops",
+      "It turns red"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "When an octopus swims, what does its body heart *do?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "It *stops* beating!",
+       "mood": "surprised"
+      },
+      {
+       "text": "That makes swimming very tiring. So an octopus likes to crawl.",
+       "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-21-blue-sky-3d.mp4",
+   "card": "Why is the sky blue?",
+   "link": [
+    {
+     "text": "Look up on a sunny day. Blue, blue, blue!",
+     "mood": "playful"
+    },
+    {
+     "text": "But why not *green?*",
+     "mood": "curious"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "Which light bounces around the most?",
+     "options": [
+      "Red",
+      "Yellow",
+      "Blue"
+     ],
+     "answer": 2,
+     "q": [
+      {
+       "text": "Which colour of light bounces off the air the *most?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "*Blue!*",
+       "mood": "excited"
+      },
+      {
+       "text": "It bounces all over the sky. So you see blue everywhere you look.",
+       "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-22-snail-nap.mp4",
+   "card": "The longest nap",
+   "link": [
+    {
+     "text": "How long did you sleep last night?",
+     "mood": "curious"
+    },
+    {
+     "text": "This little animal can sleep for *months.*",
+     "mood": "secret"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "What does the snail use to shut its door?",
+     "options": [
+      "Mud",
+      "Dried slime",
+      "A leaf"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "A snail goes inside its shell. How does it shut the *door?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "With dried *slime!*",
+       "mood": "playful"
+      },
+      {
+       "text": "It keeps the snail from drying out. Yucky... but very clever.",
+       "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-23-sock-twos.mp4",
+   "card": "Count a pile of socks, fast",
+   "link": [
+    {
+     "text": "Uh-oh. Somebody left a big pile of socks.",
+     "mood": "worried"
+    },
+    {
+     "text": "How can you count them *fast?*",
+     "mood": "curious"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "Count by twos: 2, 4, 6, 8 ... ?",
+     "options": [
+      "9",
+      "10",
+      "12"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "Two. Four. Six. Eight. What comes *next?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "*Ten!*",
+       "mood": "excited"
+      },
+      {
+       "text": "Each jump adds two more. One pair at a time.",
+       "mood": "neutral"
+      }
+     ]
+    },
+    {
+     "show": "You have 7 socks. Is one left alone?",
+     "options": [
+      "Yes, 7 is odd",
+      "No, 7 is even"
+     ],
+     "answer": 0,
+     "q": [
+      {
+       "text": "You find seven socks, and you put them in pairs. Is one sock left *alone?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "*Yes!*",
+       "mood": "excited"
+      },
+      {
+       "text": "Three pairs, and one left over. Seven is odd.",
+       "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-24-silent-k-voice3.mp4",
+   "card": "The letter that hides",
+   "link": [
+    {
+     "text": "Some letters are very shy.",
+     "mood": "secret"
+    },
+    {
+     "text": "They sit in a word... and say *nothing.*",
+     "mood": "secret"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "Which word has a silent K?",
+     "options": [
+      "King",
+      "Knee",
+      "Kite"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "King. Knee. Kite. Which one has a *silent* K?",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "*Knee!*",
+       "mood": "excited"
+      },
+      {
+       "text": "You write the K, but you only say, nee.",
+       "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "video": "videos/2026-12-25-kilo-feathers.mp4",
+   "card": "Feathers or rocks?",
+   "link": [
+    {
+     "text": "Here comes a tricky one.",
+     "mood": "playful"
+    },
+    {
+     "text": "Get ready to choose... and don't answer too *fast.*",
+     "mood": "secret"
+    }
+   ],
+   "quiz": [
+    {
+     "show": "Which one takes up more room?",
+     "options": [
+      "1 kg of rocks",
+      "1 kg of feathers"
+     ],
+     "answer": 1,
+     "q": [
+      {
+       "text": "A kilo of rocks, and a kilo of feathers. They weigh the same. But which one needs more *room?*",
+       "mood": "curious"
+      }
+     ],
+     "a": [
+      {
+       "text": "The *feathers!*",
+       "mood": "excited"
+      },
+      {
+       "text": "One feather is so light that you need a giant pile to make one kilo.",
+       "mood": "neutral"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

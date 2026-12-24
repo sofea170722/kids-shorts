@@ -3,7 +3,7 @@
 //   node tools/render3d.js <episode dir> video out.mp4 DURATION [t0]    -> 3D layer without captions
 // scene3d.js: export default (canvas, w, h) => update   where update(t) draws the frame at time t.
 const { chromium } = require('playwright'), http = require('http'), fs = require('fs'), path = require('path'), os = require('os'), { spawn } = require('child_process');
-const [ep, mode, out, ...rest] = process.argv.slice(2), W = +(process.env.W3D || 720), H = Math.round(W * 16 / 9), FPS = 30;
+const [ep, mode, out, ...rest] = process.argv.slice(2), W = +(process.env.W3D || 720), H = +(process.env.H3D || Math.round(W * 16 / 9)), FPS = 30;
 const T3 = path.join(os.homedir(), '.kit3d/node_modules/three');
 const srv = http.createServer((q, r) => {
   const u = q.url.split('?')[0];
