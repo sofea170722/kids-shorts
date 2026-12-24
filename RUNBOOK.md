@@ -40,7 +40,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
      d) 1–3 topic tags naming the real subject (#OceanAnimals, #Rainbow, #Fractions ...)
    - Every hashtag must describe this video. Never add trending or unrelated hashtags, never more than 15 (YouTube ignores ALL hashtags past 60 and can remove videos with misleading ones), no spaces or symbols inside a hashtag.
    - Tags field (not hashtags): 8–12 search phrases parents type, e.g. "octopus facts for kids", "animal facts for kids", "science for kids", "educational shorts for kids", "fun facts for kids".
-6c. No Instagram: since 2026-12-22 the owner wants YouTube only. Do not write an Instagram caption or post a Reel.
+6c. Write the TikTok and Instagram captions described in STYLE.md (owner's request, 2026-12-24). The owner posts there by hand; do not post for them.
 7. Send the video FILE and its title/description/hashtags/tags to the owner and ASK for approval. Upload only after a clear yes.
 8. As soon as the owner says yes, upload as **private with Composio** (owner's choice, 2026-12-23; its YouTube connection is KidsStories4u, channel id UCzF6q8PcKRiz9KDM4EiaNlg). One try, at most one retry, and look at the channel's uploads list for a duplicate before the retry. Never make test uploads or open empty upload sessions: they leave a blank private video on the channel and use up limits.
    a. COMPOSIO_SEARCH_TOOLS ("upload a video to a YouTube channel") gives the session id; check the YouTube connection is active and is KidsStories4u.
