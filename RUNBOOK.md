@@ -63,7 +63,8 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
 
 ## Sundays: weekly compilation (long-form, for watch hours and TV viewing)
-**Before starting, look under "Compilations" in log.md: if the coming Sunday is already there, do not make it again. (Sunday 2026-12-27 is done, approved and scheduled.)**
+**Before starting, look under "Compilations" in log.md: if the coming Sunday is already there, do not make it again. (Sunday 2026-12-27 is taken: the owner asked on 2026-12-25 for a documentary, episodes/2026-12-27-deepest-dive, in place of the quiz compilation. Do NOT build or upload a compilation for that date.)**
+**Later Sundays: check with the owner whether they want a documentary (one educational topic, no quizzes, no recap) or the compilation below.** How a documentary is made: script.py (words, depth, chapters) -> tools/narrate.py with "gap" -> script.py timing -> scene3d.js + animals.js -> part.sh for 30-second stretches, 4 at a time -> cues.py + tools/ambient.py -> mix.sh in the episode folder.
 GitHub refuses files over 100 MB: if the result is bigger, re-encode with `-c:v libx264 -preset medium -tune animation -crf 27 -c:a copy` (185 MB became 91 MB, still sharp).
 Besides the daily Short, on Sundays also build "Ollie's Week of Fun Facts #N" (N = number of compilations in log.md + 1):
 1. Take the Shorts uploaded in the last 7 days (from log.md; at least 4, else skip this week and say so).

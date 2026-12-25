@@ -38,6 +38,8 @@ It also holds `tiktok_caption` and `instagram_caption` (owner's request, 2026-12
 
 ## Weekend: one 10-minute video, public on Sunday
 
+**Sunday 2026-12-27 is a documentary (owner's request, 2026-12-25): one educational topic told as a story, no quizzes, no recap, calm narrator, chapter cards, name labels, gentle jokes. See episodes/2026-12-27-deepest-dive. The compilation format below is for weeks when the owner wants it.**
+
 "Ollie's Week of Fun Facts #N", made on Saturday together with Sunday's Short. It must run **at least 10:00**.
 - All of the week's Shorts, each followed by a "Who remembers?" quiz round (`quiz` in plan.json, see tools/compile.py): question, thinking time, answer, one new sentence of explanation.
 - If it is under 10:00, add more quiz rounds or a new fact. Never slow the video down, repeat a clip or add empty waiting time.

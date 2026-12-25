@@ -1,0 +1,3 @@
+#!/bin/sh
+# mix.sh : music.wav + voice.wav -> mix.wav at -16 LUFS (calm, voice clearly on top). Run in the work folder.
+ffmpeg -y -loglevel error -i music.wav -i voice.wav -filter_complex "[1:a]aresample=44100,highpass=f=70,volume=11dB,bass=g=2:f=220,treble=g=-2:f=7000,acompressor=threshold=-20dB:ratio=2.5:attack=6:release=180:makeup=2,aecho=0.9:0.6:40|67:0.07|0.05,alimiter=limit=0.8:level=false,apad,atrim=0:691,asplit=2[vo][vs];[0:a]highpass=f=50,volume=0.25[m];[m][vs]sidechaincompress=threshold=0.05:ratio=3:attack=60:release=700[d];[d][vo]amix=inputs=2:normalize=0,volume=6.9dB,alimiter=limit=0.82:level=false[o]" -map "[o]" -ac 1 mix.wav
