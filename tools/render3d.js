@@ -8,7 +8,7 @@ const T3 = path.join(os.homedir(), '.kit3d/node_modules/three');
 const srv = http.createServer((q, r) => {
   const u = q.url.split('?')[0];
   if (u === '/') { r.setHeader('content-type', 'text/html'); return r.end(`<body style="margin:0"><canvas id=c width=${W} height=${H}></canvas><script type="importmap">{"imports":{"three":"/three/build/three.module.js","three/addons/":"/three/examples/jsm/","kit3d":"/kit3d.js","toon3d":"/toon3d.js"}}</script><script type=module>import f from '/scene3d.js';window.upd=await f(document.getElementById('c'),${W},${H});window.shot=t=>{upd(t);return document.getElementById('c').toDataURL('image/jpeg',.95).slice(23)};window.ready=1</script>`); }
-  const f = u.startsWith('/three/') ? path.join(T3, path.normalize(u.slice(7))) : u === '/kit3d.js' || u === '/toon3d.js' ? path.join(__dirname, u.slice(1)) : u === '/scene3d.js' ? path.join(ep, 'scene3d.js') : null;
+  const f = u.startsWith('/three/') ? path.join(T3, path.normalize(u.slice(7))) : u === '/kit3d.js' || u === '/toon3d.js' ? path.join(__dirname, u.slice(1)) : /^\/[\w-]+\.js$/.test(u) ? path.join(ep, u.slice(1)) : null;
   if (!f || !fs.existsSync(f)) { r.statusCode = 404; return r.end(); } r.setHeader('content-type', 'text/javascript'); fs.createReadStream(f).pipe(r);
 });
 (async () => {

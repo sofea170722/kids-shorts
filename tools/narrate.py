@@ -1,6 +1,7 @@
 """Generate per-line narration with Kokoro and place each line at a target time.
 Usage: python3 narrate.py lines.json out.wav total_seconds [voice] [speed]
 lines.json: [{"text": "But the sky goes *dark*.", "at": 0.3, "mood": "worried"}, ...]
+  "gap" instead of "at" (long films): the line starts that many seconds after the one before it.
   mood (optional): one of MOODS below. *stars* around a word stress it. "strength" (optional, default 1) scales the feeling of that line;
   the environment variable EXPRESSION scales the whole script (default 1.6, the strong version the owner chose on 2026-12-24). Same voice always; only melody, pace and loudness change.
 Prints each line's start and end so captions can be checked."""
@@ -88,7 +89,7 @@ for ln in lines:
     wt = word_times(text, a, 0, len(a) / SR)
     if mood or stressed:
         a, warp = express(a, mood or 'neutral', strength, [t for _, t in wt], stressed); wt = [[w, warp(t)] for w, t in wt]
-    start = max(ln['at'], cursor + 0.4)
+    start = cursor + ln['gap'] if 'gap' in ln else max(ln['at'], cursor + 0.4)  # long films use "gap": seconds of quiet before the line
     i = int(start * SR)
     buf[i:i + len(a)] += a[:len(buf) - i]
     cursor = start + len(a) / SR
