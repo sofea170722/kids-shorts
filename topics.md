@@ -26,7 +26,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 - Why do cats purr?
 - ~~How do bees make honey?~~ (2026-12-26)
 - Why are flamingos pink? (their food)
-- Giraffes have the same number of neck bones as us (7)
+- ~~Giraffes have the same number of neck bones as us (7)~~ (2026-12-29)
 - Hornbills of Malaysia — why the big helmet?
 - Orangutans build a new nest every night
 
