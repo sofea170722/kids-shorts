@@ -17,5 +17,5 @@
 
 | Date | Title | Length | YouTube |
 |---|---|---|---|
-| 2026-12-27 | The Deepest Dive, ocean documentary (made; waiting for the owner's approval; planned 10:00 am) | 11:31 | not uploaded |
+| 2026-12-27 | The Deepest Dive, ocean documentary (approved 2026-12-25; upload Sat 26 Dec after 4 pm, public Sun 10:00 am) | 11:31 | not uploaded yet |
 | not released | Kids vs Grown-Ups QUIZ! Ollie's Week of Fun Facts #1 (replaced by the documentary on 2026-12-25; private, no timer) | 11:02 | https://youtu.be/bMLq2Ls6Z_4 |
