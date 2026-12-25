@@ -32,6 +32,7 @@ Each topic must be checked against a reliable source before use. Strike through 
 
 ## Maths & counting
 - ~~Count by 2s with socks~~
+- ~~Which is more pizza: one big or two small?~~ (2026-12-30)
 - What is half? (pizza)
 - Shapes in a football (pentagons & hexagons)
 - Why is zero special?
