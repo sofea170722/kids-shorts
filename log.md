@@ -12,11 +12,11 @@
 | 2026-12-27 | Science | Ice melts in a full glass: no spill (scheduled) | https://youtube.com/shorts/z7VVlAQfyl4 |
 | 2026-12-28 | Science | Magnets stick to iron and steel, not gold or foil (scheduled) | https://youtube.com/shorts/8z5PVXozbi0 |
 | 2026-12-29 | Animals & nature | You and a giraffe both have 7 neck bones (scheduled) | https://youtube.com/shorts/p1CQ7tTydxQ |
-| 2026-12-30 | Maths | One big pizza is more than two small ones (approved; reel scheduled; YouTube upload Sat 26 Dec after 4 pm) | not uploaded yet |
+| 2026-12-30 | Maths | One big pizza is more than two small ones (scheduled) | https://youtube.com/shorts/6Ks7DqESDZM |
 
 ## Compilations
 
 | Date | Title | Length | YouTube |
 |---|---|---|---|
-| 2026-12-27 | The Deepest Dive, ocean documentary (approved 2026-12-25; upload Sat 26 Dec after 4 pm, public Sun 10:00 am) | 11:31 | not uploaded yet |
+| 2026-12-27 | The Deepest Dive, ocean documentary (scheduled 10:00 am) | 11:31 | https://youtu.be/m7nbNtJRqJg |
 | not released | Kids vs Grown-Ups QUIZ! Ollie's Week of Fun Facts #1 (replaced by the documentary on 2026-12-25; private, no timer) | 11:02 | https://youtu.be/bMLq2Ls6Z_4 |
