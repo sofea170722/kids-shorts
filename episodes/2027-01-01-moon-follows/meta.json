@@ -1,0 +1,50 @@
+{
+ "duration": 46.5,
+ "seed": 101,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "theme": "Fun science",
+ "topic": "Why does the Moon seem to follow us?",
+ "title": "Is the Moon FOLLOWING You? 🌙🦆 | Science Facts for Kids",
+ "description": "Your child will learn: the Moon is not following us. It is so far away (about 30 Earths would fit in between!) that our little steps change almost nothing. Near things slide past, but the Moon seems to stay.\nTry it at home: look out of a car or bus window. What rushes past? What stays?\nA new fun fact every day on KidsStories4u!\n\n#Shorts #ScienceForKids #Moon #KidsLearning #FunFactsForKids #EducationalVideos #KidsStories4u #STEMforKids #SpaceForKids #WhyQuestions",
+ "tiktok_caption": "Is the Moon following you? Yes or no? 🌙 Somebody is... look behind Ollie. 🦆\n#moon #science #quiz #kidsstories4u",
+ "instagram_caption": "Is the Moon following you? 🌙\n\nAsk your kids on the next night drive. Then ask the driver, and watch them say \"um... look, a cow!\" 😏\n\nSend this to someone who still waves at the Moon. 🦆\n\n#ScienceForKids #CuriousKids #ParentingLife #SpaceForKids #KidsStories4u",
+ "tags": [
+  "why does the moon follow us",
+  "moon for kids",
+  "is the moon following me",
+  "space for kids",
+  "science for kids",
+  "why questions for kids",
+  "how far is the moon for kids",
+  "fun facts for kids",
+  "learning videos for kids",
+  "educational shorts for kids"
+ ],
+ "sources": [
+  "https://coolcosmos.ipac.caltech.edu/ask/177-Why-does-the-Moon-follow-me-when-I-move",
+  "https://earthsky.org/astronomy-essentials/moon-and-stars-distance-appearance/",
+  "https://spaceplace.nasa.gov/moon-distance/en/"
+ ],
+ "note": "Asked for by the owner 2026-12-27. The Earths and the Moon in the 30-Earths picture are not to scale with each other (the real Moon is about a quarter of Earth's width).",
+ "thumb": {
+  "t": 17.6,
+  "zoom": 1.0,
+  "cx": 0.5,
+  "cy": 0.5,
+  "y": 300,
+  "lines": [
+   [
+    "Is the MOON",
+    165,
+    "#FFFFFF"
+   ],
+   [
+    "FOLLOWING me?",
+    150,
+    "#FFE14D",
+    1560
+   ]
+  ]
+ }
+}
