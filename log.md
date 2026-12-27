@@ -14,6 +14,10 @@
 | 2026-12-29 | Animals & nature | You and a giraffe both have 7 neck bones (scheduled) | https://youtube.com/shorts/p1CQ7tTydxQ |
 | 2026-12-30 | Maths | One big pizza is more than two small ones (scheduled) | https://youtube.com/shorts/6Ks7DqESDZM |
 | 2026-12-31 | Words & spelling | RACECAR is the same backwards, BANANA is not (scheduled) | https://youtube.com/shorts/cFJYD1HCJIc |
+| 2027-01-01 | Science | The Moon only looks as if it follows us (scheduled) | https://youtube.com/shorts/QBoEH-rMma4 |
+| 2027-01-02 | Animals & nature | Eye colour: how much brown melanin (scheduled) | https://youtube.com/shorts/K0cHvxdHiYg |
+| 2027-01-03 | Science | Air has weight, so a balloon comes down (scheduled) | https://youtube.com/shorts/CzeqtRKUD1c |
+| 2027-01-04 | Science | Genes: half from each parent (dog family) (scheduled) | https://youtube.com/shorts/Pbgkc3DzhNo |
 
 ## Compilations
 
