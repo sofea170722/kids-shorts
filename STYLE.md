@@ -1,6 +1,6 @@
 # The new style (owner's choice, 2026-12-24)
 
-Every daily video uses this, one new video a day for YouTube and the Facebook page. Reference episode: `episodes/2026-12-25-kilo-feathers/`. Where this differs from RUNBOOK.md or PLAYBOOK.md, this file wins. Facts, safety, approval and upload rules there still apply.
+Every daily video uses this, one new video a day for YouTube (Facebook is filled by the owner's Instagram posts since 2026-12-27; see RUNBOOK 6d). Reference episode: `episodes/2026-12-25-kilo-feathers/`. Where this differs from RUNBOOK.md or PLAYBOOK.md, this file wins. Facts, safety, approval and upload rules there still apply.
 
 1. **First frame = the question.** Two title lines at the top from frame 0 (they are also the cover), while the voice asks it. No "Hey friends", no logo, no introduction.
 2. **A question a child would ask, that a grown-up may get wrong.** Child and parent watch together, so line 3 can tease the grown-ups ("Even grown-ups get this wrong"). Do not use the same tease two days running.
