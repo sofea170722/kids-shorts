@@ -13,7 +13,7 @@
 | 2026-12-28 | Science | Magnets stick to iron and steel, not gold or foil (scheduled) | https://youtube.com/shorts/8z5PVXozbi0 |
 | 2026-12-29 | Animals & nature | You and a giraffe both have 7 neck bones (scheduled) | https://youtube.com/shorts/p1CQ7tTydxQ |
 | 2026-12-30 | Maths | One big pizza is more than two small ones (scheduled) | https://youtube.com/shorts/6Ks7DqESDZM |
-| 2026-12-31 | Words & spelling | RACECAR is the same backwards, BANANA is not (waiting for approval) | not uploaded yet |
+| 2026-12-31 | Words & spelling | RACECAR is the same backwards, BANANA is not (approved; YouTube upload Sun 27 Dec after 4 pm) | not uploaded yet |
 
 ## Compilations
 
