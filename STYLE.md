@@ -29,7 +29,7 @@ So every video needs all five of these:
 
 Captions carry the joke too: one cheeky line on TikTok and Instagram. Reference: `episodes/2026-12-25-kilo-feathers-v2/`.
 
-meta.json also holds `facebook_caption` (spoken to parents, 2 short lines, 3 hashtags) and `facebook_first_comment` (one easy question).
+(Not needed since 2026-12-27, see RUNBOOK 6b:) meta.json also holds `facebook_caption` (spoken to parents, 2 short lines, 3 hashtags) and `facebook_first_comment` (one easy question).
 
 It also holds `tiktok_caption` and `instagram_caption` (owner's request, 2026-12-24). The owner posts on both by hand: write the captions and send them with the video, but never post there. Speak to parents.
 - TikTok: the question plus one line that makes people pick, 1-2 emoji, 5 hashtags.

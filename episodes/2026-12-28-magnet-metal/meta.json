@@ -28,5 +28,25 @@
   "https://www.cmosc.org/the-science-of-magnets-for-kids/"
  ],
  "note": "Approved by the owner 2026-12-24. YouTube: uploaded private with publishAt 2026-12-28 09:00 MYT. Our scheduled Facebook reel (1476036794740968) was deleted on 2026-12-27 at the owner's request: their Instagram posts put the video on the Facebook page.",
- "youtube_id": "8z5PVXozbi0"
+ "youtube_id": "8z5PVXozbi0",
+ "thumb": {
+  "t": 23,
+  "zoom": 1.2,
+  "cx": 0.47,
+  "cy": 0.5,
+  "y": 330,
+  "lines": [
+   [
+    "GOLD?",
+    250,
+    "#FFE14D"
+   ],
+   [
+    "Will it stick?",
+    150,
+    "#FFFFFF",
+    1530
+   ]
+  ]
+ }
 }

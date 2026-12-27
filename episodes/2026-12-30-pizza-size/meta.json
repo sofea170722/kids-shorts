@@ -29,5 +29,25 @@
  ],
  "note": "Same 3:2 ratio as the well-known 18-inch against two 12-inch example. Approved by the owner 2026-12-26 for YouTube and Facebook. YouTube: uploaded private with publishAt 2026-12-30 09:00 MYT. Our scheduled Facebook reel (4477137232508931) was deleted on 2026-12-27 at the owner's request: their Instagram posts put the video on the Facebook page.",
  "youtube_id": "6Ks7DqESDZM",
- "facebook_video_id": "1195139102950831"
+ "facebook_video_id": "1195139102950831",
+ "thumb": {
+  "t": 48.5,
+  "zoom": 1.0,
+  "cx": 0.5,
+  "cy": 0.5,
+  "y": 310,
+  "lines": [
+   [
+    "1 BIG or 2?",
+    190,
+    "#FFE14D"
+   ],
+   [
+    "Which is MORE?",
+    145,
+    "#FFFFFF",
+    1560
+   ]
+  ]
+ }
 }

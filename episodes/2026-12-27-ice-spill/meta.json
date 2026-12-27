@@ -29,5 +29,25 @@
  ],
  "note": "Approved by the owner 2026-12-24. YouTube: public since 2026-12-27 09:00 MYT. Our scheduled Facebook reel (1158566016952260) was deleted on 2026-12-27 at the owner's request: their Instagram posts put the video on the Facebook page.",
  "youtube_id": "z7VVlAQfyl4",
- "facebook_video_id": "1208650141677440"
+ "facebook_video_id": "1208650141677440",
+ "thumb": {
+  "t": 17.5,
+  "zoom": 1.15,
+  "cx": 0.52,
+  "cy": 0.5,
+  "y": 330,
+  "lines": [
+   [
+    "SPILL?",
+    250,
+    "#FFE14D"
+   ],
+   [
+    "or NO SPILL?",
+    150,
+    "#FFFFFF",
+    1500
+   ]
+  ]
+ }
 }
