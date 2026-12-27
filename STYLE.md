@@ -32,7 +32,7 @@ Captions carry the joke too: one cheeky line on TikTok and Instagram. Reference:
 (Not needed since 2026-12-27, see RUNBOOK 6e:) meta.json also holds `facebook_caption` (spoken to parents, 2 short lines, 3 hashtags) and `facebook_first_comment` (one easy question).
 
 It also holds `tiktok_caption` and `instagram_caption` (owner's request, 2026-12-24). The owner posts on both by hand: write the captions and send them with the video, but never post there. Speak to parents.
-- TikTok: the question plus one line that makes people pick, 1-2 emoji, 5 hashtags.
+- TikTok: the question plus one line that makes people pick, 1-2 emoji, at most 5 hashtags. **Always include #quiz** (owner's request, 2026-12-27) and #kidsstories4u; the rest name the real subject.
 - Instagram: the question first, a blank line, "ask your kids" in fresh words, a reason to send it to someone, 5 hashtags.
 - Do not give away the answer. Remind the owner to switch on the AI label (the narrator is an AI voice).
 
