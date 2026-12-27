@@ -19,8 +19,12 @@ Each topic must be checked against a reliable source before use. Strike through 
 - Where does the Sun go at night? (Earth spins)
 - Why do we have seasons? (tilt — keep simple)
 - How do plants drink water?
+- ~~Why does the Moon seem to follow us?~~ (2027-01-01, asked for by the owner)
+- ~~Why does a balloon always come down?~~ (2027-01-03, asked for by the owner)
+- ~~Why do children look like their parents?~~ (2027-01-04, asked for by the owner)
 
 ## Animals & nature
+- ~~Why do people have different eye colours?~~ (2027-01-02, asked for by the owner)
 - ~~Octopus has 3 hearts and blue blood~~
 - ~~A snail can sleep for days~~ (used as: a snail can nap for months)
 - Why do cats purr?

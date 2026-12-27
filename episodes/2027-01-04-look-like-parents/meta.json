@@ -1,0 +1,51 @@
+{
+ "duration": 48.5,
+ "seed": 104,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "theme": "Fun science",
+ "topic": "Why do children look like their parents?",
+ "title": "Why Do You Look Like Your PARENTS? 👶🧬 | Science for Kids",
+ "description": "Your child will learn: genes are tiny instructions inside us. About half come from the mother and half from the father we were born from, in a different mix each time. That is why brothers and sisters are not the same. And every family shares hugs.\nTry it at home: find one thing you share with someone in your family. It can be a laugh!\nA new fun fact every day on KidsStories4u!\n\n#Shorts #ScienceForKids #Genes #KidsLearning #FunFactsForKids #EducationalVideos #KidsStories4u #STEMforKids #HumanBodyForKids #WhyQuestions",
+ "tiktok_caption": "Who gives you more: MUM or DAD? Careful... they are both listening. 👀\n#family #science #quiz #kidsstories4u",
+ "instagram_caption": "Who gives you more: Mum or Dad? 👶\n\nAsk your kids at dinner, when everybody is listening. Then run. 😏\n\nSend this to the person in your family who says \"she gets that from ME\". 🧬\n\n#ScienceForKids #CuriousKids #ParentingLife #FamilyLife #KidsStories4u",
+ "tags": [
+  "why do we look like our parents",
+  "genes for kids",
+  "dna for kids",
+  "why do brothers and sisters look different",
+  "genetics for kids",
+  "human body for kids",
+  "science for kids",
+  "why questions for kids",
+  "learning videos for kids",
+  "educational shorts for kids"
+ ],
+ "sources": [
+  "https://www.amnh.org/explore/ology/ology-cards/089-gene",
+  "https://www.thetech.org/ask-a-geneticist/what-determines-how-much-i-look-my-parents",
+  "https://babyschool.yale.edu/why-doesnt-my-baby-look-like-me/",
+  "https://theconversation.com/curious-kids-how-does-our-dna-relate-to-our-personality-and-appearance-168489"
+ ],
+ "note": "Asked for by the owner 2026-12-27. Monsters instead of people, and the line 'All families share hugs', so that adopted and step children are included.",
+ "thumb": {
+  "t": 44.0,
+  "zoom": 1.0,
+  "cx": 0.5,
+  "cy": 0.5,
+  "y": 320,
+  "lines": [
+   [
+    "MUM or DAD?",
+    165,
+    "#FFE14D"
+   ],
+   [
+    "Who gives more?",
+    135,
+    "#FFFFFF",
+    1560
+   ]
+  ]
+ }
+}
