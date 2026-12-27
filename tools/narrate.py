@@ -77,12 +77,14 @@ def word_times(text, a, t0, t1):
     ks = sorted(anchor) + [len(ws)]; at = est + [t1 - t0]; out = []
     for x, y in zip(ks, ks[1:]):
         A = anchor[x]; B = anchor.get(y, t1 - t0)
-        for i in range(x, y): out.append([ws[i], round(t0 + A + (B - A) * (at[i] - at[x]) / (at[y] - at[x]), 3)])
+        for i in range(x, y): out.append([ws[i][0] if len(ws[i]) == 2 and ws[i][1] == ',' else ws[i], round(t0 + A + (B - A) * (at[i] - at[x]) / (at[y] - at[x]), 3)])
     return out
 for ln in lines:
     mood = ln.get('mood'); strength = float(ln.get('strength', 1)) * EXPRESSION; text = ln['text'].replace('*', '')
     stressed = [i for i, w in enumerate(ln['text'].split()) if '*' in w]; sp = speed * (1 + (MOODS[mood][2] - 1) * strength) if mood else speed
-    a, sr = k.create(text, voice=voice, speed=sp, lang='en-gb' if voice.startswith('b') else 'en-us')
+    spoken = text
+    for x, y in ln.get('say', {}).items(): spoken = spoken.replace(x, y)  # "say": {"palindrome": "pallindrome"} fixes how a word is spoken; captions keep the real spelling
+    a, sr = k.create(spoken, voice=voice, speed=sp, lang='en-gb' if voice.startswith('b') else 'en-us')
     # trim leading/trailing silence
     idx = np.where(np.abs(a) > 0.01)[0]
     if len(idx): a = a[max(0, idx[0] - 600): idx[-1] + 1200]
