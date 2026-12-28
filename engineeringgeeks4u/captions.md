@@ -111,3 +111,24 @@ Fix one problem at a time:
 Which part surprised you most? 👇
 
 #engineering #skyscraper #construction #civilengineering #architecture #howitworks #stem #3danimation
+
+## Skyscraper, version with jokes (`skyscraper-jokes.mp4`)
+
+Same YouTube title and tags. Description starts with: "Stack floors up to the sky, and the tower sinks into the soil. Congratulations, you built a basement. So let's fix that, one problem at a time."
+
+**TikTok caption:**
+We tried to build a skyscraper. We got a basement 😅 Who's climbing 40 floors for a forgotten phone? 📱👇 #skyscraper #engineering #construction #howitworks #fypviralシ
+
+**Instagram caption:**
+Step 1: build a skyscraper. Step 2: watch it sink. Congratulations, you built a basement 😅
+
+Let's try again:
+🪨 Soft soil → piles down to rock
+🏗️ Walls too thick → steel skeleton
+💨 Wind → concrete core
+🤢 Swaying → a giant pendulum (and a bucket)
+🛗 40 floors → elevators with brakes that grab the rails
+
+Would you climb 40 floors for your phone? 📱👇
+
+#engineering #skyscraper #construction #civilengineering #architecture #howitworks #stem #3danimation
