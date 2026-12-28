@@ -18,7 +18,7 @@ Not clear which channel is meant? Ask. Name the account in every Composio YouTub
 1. **Watch the video.** Contact sheets with ffmpeg (`fps=1/3,scale=480:-1,tile=4x5`) and a strip of the burned-in captions (`fps=1.5,crop=iw:ih*0.16:0:ih*0.62,scale=380:-1,tile=5x18`) give the whole script; no speech-to-text needed. Every claim in the text must come from the video.
 2. **Check the channel.** COMPOSIO_SEARCH_TOOLS for the session id, then YOUTUBE_LIST_CHANNEL_VIDEOS (`mine: true`) and YOUTUBE_GET_VIDEO_DETAILS_BATCH with `status`: look for a duplicate, copy the current style, and note scheduled times (`publishAt`).
 3. **Thumbnail.** `python3 .claude/skills/youtube-upload/thumb.py video.mp4 out.jpg --t 53.2 --top "HOW TO BUILD A" --main "ROBOT VACUUM" --badge "FROM A FAN ON WHEELS"`. Pick a frame of the finished object with NO burned-in caption (they fall between two captions, often only 0.1 s long, so tile that stretch frame by frame). Look at the result: no words over the object or the watermark. Must be under 2 MB.
-4. **Texts**, saved in `engineeringgeeks4u/captions.md` (see the entries there for the pattern):
+4. **Texts**, saved in `engineeringgeeks4u/captions.md` (create it if missing; copy the pattern of the latest videos on the channel):
    - Title: `How to Build a ... <2 emoji> #Shorts`, under 100 characters.
    - Description: the problem in 1-2 lines, "So let's fix that, one problem at a time.", one emoji line per part, "What should we build next? Tell us in the comments 👇", then 5 hashtags that describe the video.
    - Tags: 9-12 search phrases. Category 27 (Education).
