@@ -12,7 +12,9 @@
 - Nobody gets hurt. No jokes about real disasters, real people, nationalities or workers.
 - Write new jokes, never ones taken from other videos.
 - Examples: "The tower sinks. Congratulations, you built a basement." / "The walls get so thick, the sofa is the living room." / "Nobody climbs forty floors. Especially not for a forgotten phone."
-- The skyscraper Short was made before this rule and has no spoken jokes.
+- Repeat the first joke as a callback in the last line ("You got a skyscraper. Not a basement.").
+- Give each joke its own picture gag, drop the music under the line, then a small drum sting.
+- `skyscraper-jokes.mp4` is the example. `skyscraper.mp4` is the first version, without jokes.
 
 Notes from a reference Reel about building a backyard pool (about 55 s, watched 2026-12-28).
 Learn from its method. Never copy its script, topic, pictures, sound or characters.
@@ -37,7 +39,7 @@ Learn from its method. Never copy its script, topic, pictures, sound or characte
 - Check every claim before the script is final.
 
 ## How to build one
-`skyscraper/` is the pattern: `lines.json` (script and caption phrases), `scene3d.js` (3D scene, cameras, labels), `audio.py` (music and effects), `build.sh`. Narration comes first and all pictures are timed to its words.
+`skyscraper/` (on branch `claude/optimistic-lovelace-czojva`) is the pattern: `lines.json` (script and caption phrases), `scene3d.js` (3D scene, cameras, labels), `audio.py` (music and effects), `build.sh`. Lines with a `joke` name in `lines.json` do not count in the scene's line numbers. Narration comes first and all pictures are timed to its words.
 
 ## Topic ideas
 1. Suspension bridge: a plank sags, add cables, towers, anchors, stiff deck against the wind

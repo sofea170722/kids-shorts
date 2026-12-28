@@ -1,7 +1,7 @@
 """Music bed and sound effects for this episode. python3 audio.py voice.json out.wav DURATION"""
 import json,sys,numpy as np,soundfile as sf
 from scipy.signal import butter,sosfilt
-SR=44100; T=json.load(open(sys.argv[1])); D=float(sys.argv[3]); N=int(D*SR); mus=np.zeros(N); fx=np.zeros(N); rg=np.random.default_rng(5)
+SR=44100; A=json.load(open(sys.argv[1])); K=[l.get('joke') for l in json.load(open('lines.json'))]; T=[x for x,k in zip(A,K) if not k]; J={k:x for x,k in zip(A,K) if k}; D=float(sys.argv[3]); N=int(D*SR); mus=np.zeros(N); fx=np.zeros(N); rg=np.random.default_rng(5)
 S=lambda i:T[i]['start']
 W=lambda i,w:next(x[1] for x in T[i]['words'] if x[0].lower().startswith(w))
 def add(b,s,t,g=1.):
@@ -55,4 +55,17 @@ add(fx,clank(500),W(19,'and')+.05,.3); add(fx,whoosh(W(19,'brakes')-W(19,'and'))
 for i in range(20): add(fx,clank(1700+i*30),S(20)+.1+i*.048,.03)
 for i,m in enumerate((74,77,81,86,89)): add(fx,ding(midi(m)),W(20,'and')+.1+i*.11,.06)
 for i,m in enumerate((62,69,74,78,81)): add(fx,ding(midi(m+12)),S(21)+.02*i,.055)
+# --- jokes: the music drops away under the line, then a small drum sting ---
+def snare(d=.14): x=tt(d); return flt(rg.standard_normal(len(x)),900,6000)*np.exp(-x*32)+.6*np.sin(2*np.pi*190*x)*np.exp(-x*30)
+def splash(): x=tt(.8); return flt(rg.standard_normal(len(x)),5000,14000)*np.exp(-x*6)
+def buzz(d=.42): x=tt(d); return (np.sign(np.sin(2*np.pi*165*x))*.3+np.sin(2*np.pi*165*x))*np.minimum(1,np.minimum(x,d-x)*60)
+def bonk(): x=tt(.35); return np.sin(2*np.pi*(520*x-420*x*x))*np.exp(-x*12)
+duck=np.ones(N); ax=np.arange(N)/SR
+for k,v in J.items():
+    a,b=v['start']-.2,v['end']+.05; duck*=1-.85*np.clip(np.minimum((ax-a)/.12,(b+.25-ax)/.25),0,1)
+    e=v['end']+.02; add(fx,snare(),e,.22); add(fx,snare(),e+.12,.22); add(fx,splash(),e+.26,.16); add(fx,kick(),e+.26,.3)
+mus*=duck
+w=lambda k,q:next(x[1] for x in J[k]['words'] if x[0].lower().startswith(q))
+add(fx,bonk(),w('bucket','bucket')-.05,.3); add(fx,clank(620),w('bucket','bucket')+.12,.12)
+for z in (.12,.68,1.24): add(fx,buzz(),J['phone']['start']+z,.09)
 o=mus*.62+fx; k=int(.9*SR); o[-k:]*=np.linspace(1,0,k); sf.write(sys.argv[2],(np.tanh(o*1.1)*.45).astype(np.float32),SR)
