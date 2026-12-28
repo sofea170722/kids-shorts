@@ -1,0 +1,3 @@
+- Thick brick walls cost floor space; steel frame with hanging walls: https://en.wikipedia.com/wiki/Monadnock_Block
+- Tuned mass damper moves against the sway and reduces motion sickness: https://ca.news.yahoo.com/660-ton-pendulum-protects-taiwans-180430672.html
+- Elevator safeties grip the guide rails: https://www.tkelevator.com/us-en/tools/classroom-on-demand/governor-module.html

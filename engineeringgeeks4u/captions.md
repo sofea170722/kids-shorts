@@ -72,3 +72,42 @@ Because with one, the body spins the other way. Then come the other problems:
 Send this to a friend who flies drones 🎥 What should we build next?
 
 #engineering #drone #quadcopter #howitworks #stem #dronelife #technology #3danimation
+
+---
+
+# How to Build a Skyscraper
+
+**YouTube title:** How to Build a Skyscraper 🏙️🏗️ #Shorts
+
+**YouTube description:**
+Stack floors up to the sky, and the tower sinks into the soil. So let's fix that, one problem at a time.
+
+🪨 Piles: reach down to solid rock, and the rock carries the weight
+🏗️ Steel skeleton: columns carry the load, so the walls just hang on
+🧱 Concrete core: a stiff spine up the middle
+🟡 Tuned mass damper: a giant pendulum that swings against the sway
+🛗 Elevators: a counterweight balances the cabin, and brakes grab the rails if it falls
+🌆 Glass walls: seal it in and light it up
+
+What should we build next? Tell us in the comments 👇
+
+#engineering #skyscraper #construction #howitworks #STEM
+
+**YouTube tags:** skyscraper, how skyscrapers are built, how to build a skyscraper, construction, civil engineering, structural engineering, tuned mass damper, foundation piles, engineering, how it works, architecture, STEM
+
+**TikTok caption:**
+Why does a skyscraper need a giant pendulum at the top? 🏙️ Without it, people up there can feel seasick 🤢 What should we build next? 👇 #skyscraper #engineering #construction #howitworks #fypviralシ
+
+**Instagram caption:**
+How do you stop a 40-floor tower from sinking, bending and making people seasick? 🏙️
+
+Fix one problem at a time:
+🪨 Soft soil → piles down to rock
+🏗️ Walls too thick → steel skeleton
+💨 Wind → concrete core
+🤢 Swaying → a giant pendulum
+🛗 40 floors → elevators with brakes that grab the rails
+
+Which part surprised you most? 👇
+
+#engineering #skyscraper #construction #civilengineering #architecture #howitworks #stem #3danimation
