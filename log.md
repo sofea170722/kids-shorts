@@ -11,6 +11,7 @@
 | 2026-12-26 | Animals | Twelve bees make one teaspoon of honey | https://youtube.com/shorts/88ZYc1RevU4 |
 | 2026-12-27 | Science | Ice melts in a full glass: no spill | https://youtube.com/shorts/z7VVlAQfyl4 |
 | 2026-12-28 | Science | Magnets stick to iron and steel, not gold or foil | https://youtube.com/shorts/8z5PVXozbi0 |
+| 2026-12-28 | Quiz | One cup or ten cups: which plant is happier? (extra Short, 8 pm, cinematic look, scheduled) | https://youtube.com/shorts/E0ZsMRDaXvY |
 | 2026-12-29 | Animals & nature | You and a giraffe both have 7 neck bones (scheduled) | https://youtube.com/shorts/p1CQ7tTydxQ |
 | 2026-12-30 | Maths | One big pizza is more than two small ones (scheduled) | https://youtube.com/shorts/6Ks7DqESDZM |
 | 2026-12-31 | Words & spelling | RACECAR is the same backwards, BANANA is not (scheduled) | https://youtube.com/shorts/cFJYD1HCJIc |

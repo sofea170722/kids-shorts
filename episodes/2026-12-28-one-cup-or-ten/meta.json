@@ -1,11 +1,45 @@
 {
- "duration": 49, "seed": 31, "voice": "af_heart", "speed": 0.95, "theme": "Quick quiz",
+ "duration": 49,
+ "seed": 31,
+ "voice": "af_heart",
+ "speed": 0.95,
+ "theme": "Quick quiz",
  "topic": "Which plant is happier: one cup of water or ten cups?",
  "title": "One Cup or Ten Cups? 🌱💧 Which Plant Is Happier? | Quick Quiz for Kids",
  "description": "Your child will learn: roots need water AND air. Too much water pushes the air out of the soil, so the plant goes floppy.\nTry it at home: touch the soil first. If it feels dry, a little plant needs just a little water. Bigger plants need more.\nA new fun fact every day on KidsStories4u!\n\n#Shorts #QuizForKids #ScienceForKids #KidsLearning #FunFactsForKids #EducationalVideos #KidsStories4u #PlantsForKids #BrainTeaserForKids #STEMforKids",
  "tiktok_caption": "ONE cup or TEN cups... which plant is happier? 🌱💧 Pick before the countdown! The cat brought a hose. Nobody asked the cat. 🐱\n#fypviralシ #quiz #kidsstories4u #plants #brainteaser",
  "instagram_caption": "One cup of water or ten cups: which plant is happier? 🌱💧\n\nAsk your kids before you press play. The cat tried to help. The cat brought a hose. 🐱\n\nSend this to the person whose plants never survive.\n\n#BrainTeaser #CuriousKids #ParentingLife #ScienceForKids #KidsStories4u",
- "tags": ["quiz for kids", "plant quiz for kids", "how much water does a plant need", "roots need air", "overwatering plants for kids", "brain teaser for kids", "science for kids", "educational shorts for kids"],
- "sources": ["https://hgic.clemson.edu/factsheet/indoor-plants-watering/", "https://extension.umd.edu/resource/overwatered-indoor-plants"],
- "thumb": {"t": 24.3, "zoom": 1, "y": 260, "lines": [["1 CUP or", 170, "#FFFFFF"], ["10 CUPS?", 200, "#FFE14D", 450]]}
+ "tags": [
+  "quiz for kids",
+  "plant quiz for kids",
+  "how much water does a plant need",
+  "roots need air",
+  "overwatering plants for kids",
+  "brain teaser for kids",
+  "science for kids",
+  "educational shorts for kids"
+ ],
+ "sources": [
+  "https://hgic.clemson.edu/factsheet/indoor-plants-watering/",
+  "https://extension.umd.edu/resource/overwatered-indoor-plants"
+ ],
+ "thumb": {
+  "t": 24.3,
+  "zoom": 1,
+  "y": 260,
+  "lines": [
+   [
+    "1 CUP or",
+    170,
+    "#FFFFFF"
+   ],
+   [
+    "10 CUPS?",
+    200,
+    "#FFE14D",
+    450
+   ]
+  ]
+ },
+ "youtube_id": "E0ZsMRDaXvY"
 }
