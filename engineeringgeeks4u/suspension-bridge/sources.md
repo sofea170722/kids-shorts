@@ -1,0 +1,4 @@
+- Cable, hangers, towers in compression, anchor blocks: https://wsdot.wa.gov/TNBhistory/suspension-bridges.htm
+- Wind twisted the thin 1940 Tacoma Narrows deck: https://wsdot.wa.gov/TNBhistory/bridges-failure.htm
+- Open stiffening truss lets wind blow through (1950 bridge): https://en.wikipedia.org/wiki/Tacoma_Narrows_Bridge_(1950)
+- Gaps and metal teeth for heat and cold: https://www.slashgear.com/2150984/highway-bridge-gaps-serve-purpose/ and https://en.wikipedia.org/wiki/Expansion_joint
