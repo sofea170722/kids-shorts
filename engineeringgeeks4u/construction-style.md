@@ -1,5 +1,19 @@
 # Construction videos: what works, and how we do it
 
+## Which style for which video (owner's rule, 2026-12-28)
+- **Construction and civil engineering** (buildings, bridges, tunnels, dams, roads, foundations): the style on this page, with jokes.
+- **Everything else** (jet engines, drones, cars, aerospace, robots): keep the earlier channel style, as in `robot-vacuum.mp4` and `drone.mp4`. Do not use this page for those.
+
+## Jokes (construction videos only)
+- 2 or 3 per video: one in the first 5 seconds, one on the biggest failure, one near the end.
+- Short, dry and said in the same calm voice, 3 to 8 words, right after the failure. Leave half a second for the laugh.
+- Let the picture do it too: a character's reaction, a silly label, a sound that lands on the beat.
+- The joke comes from the engineering problem and never makes a fact wrong or hides the explanation.
+- Nobody gets hurt. No jokes about real disasters, real people, nationalities or workers.
+- Write new jokes, never ones taken from other videos.
+- Examples: "The tower sinks. Congratulations, you built a basement." / "The walls get so thick, the sofa is the living room." / "Nobody climbs forty floors. Especially not for a forgotten phone."
+- The skyscraper Short was made before this rule and has no spoken jokes.
+
 Notes from a reference Reel about building a backyard pool (about 55 s, watched 2026-12-28).
 Learn from its method. Never copy its script, topic, pictures, sound or characters.
 
