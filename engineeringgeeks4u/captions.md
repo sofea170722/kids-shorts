@@ -210,3 +210,41 @@ One problem at a time:
 What job would you teach it first? 👇
 
 #robot #humanoidrobot #robotics #engineering #ai #embodiedai #howitworks #stem
+
+## Build a Self-Driving Car at Home
+
+**YouTube title:** Build a Self-Driving Car at Home with Arduino 🚗🤖 #shorts
+
+**YouTube description:**
+This little car looks left, looks right and takes the open path. And you can build it at home.
+
+🧠 Arduino Uno: the brain
+👀 Distance sensor: the eyes
+🛣️ Change the program and it follows a lane
+🚁 Same electronics, next project: two propellers that keep a beam level, the same idea that keeps a drone steady (tabletop build, it does not fly)
+
+📘 Build Real Robots: 21-page guide, 7 Arduino programs and the full parts list. Link in our channel profile.
+
+This video is a 3D animation of the projects in the guide. Parts are not included. Under 16, build with an adult.
+
+Which one would you build first? 👇
+
+#arduino #robotics #selfdrivingcar #engineering #diy
+
+**YouTube tags:** arduino, self driving car, arduino car, robot car, arduino projects, obstacle avoiding robot, line follower robot, drone balancer, PID control, robotics for beginners, diy electronics, STEM, engineering
+
+**TikTok caption:**
+This little car drives itself, and you can build it at home 🤖🚗 Full guide + 7 Arduino programs: link in my profile. #arduino #robotics #selfdrivingcar #stem #diy #engineering #fypviralシ
+
+**Instagram caption:**
+Build a car that drives itself 🚗🤖
+
+It looks left, looks right and takes the open path. Change the program and it follows a lane. Then use the same electronics to learn how a drone stays steady.
+
+📘 21-page guide
+💻 7 Arduino programs
+🛒 Full parts list
+
+Build Real Robots: link in bio.
+
+#arduino #robotics #selfdrivingcar #stem #diyelectronics #engineering #maker #arduinoproject
