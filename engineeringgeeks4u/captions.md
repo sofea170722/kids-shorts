@@ -223,7 +223,7 @@ This little car looks left, looks right and takes the open path. And you can bui
 🛣️ Change the program and it follows a lane
 🚁 Same electronics, next project: two propellers that keep a beam level, the same idea that keeps a drone steady (tabletop build, it does not fly)
 
-📘 Build Real Robots: 21-page guide, 7 Arduino programs and the full parts list. Link in our channel profile.
+📘 Build Real Robots: 65-page guide, 7 Arduino programs and the full parts list. Link in our channel profile.
 
 This video is a 3D animation of the projects in the guide. Parts are not included. Under 16, build with an adult.
 
@@ -241,7 +241,7 @@ Build a car that drives itself 🚗🤖
 
 It looks left, looks right and takes the open path. Change the program and it follows a lane. Then use the same electronics to learn how a drone stays steady.
 
-📘 21-page guide
+📘 65-page guide
 💻 7 Arduino programs
 🛒 Full parts list
 
