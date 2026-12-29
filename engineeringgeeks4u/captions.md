@@ -170,3 +170,43 @@ Let's try again:
 Did you know what those metal teeth in the road were for? 👇
 
 #engineering #bridge #construction #civilengineering #suspensionbridge #howitworks #stem #3danimation
+
+---
+
+# How to Build a Humanoid Robot
+
+**YouTube title:** How to Build a Humanoid Robot 🤖🍎 #Shorts
+
+**YouTube description:**
+Give a robot metal bones in a human shape, and it falls flat. So let's fix that, one problem at a time.
+
+⚙️ Motors in the joints: gears inside trade speed for strength
+⚖️ Tilt sensor and force-sensing feet: feel a push and correct it up to a thousand times a second
+💻 Simulation: thousands of virtual copies fall, learn and try again
+👀 Two cameras: compare two views to measure distance
+✋ Hands: small motors curl each finger around the object
+🧠 Embodied AI: turns what the robot sees and what you say into movement
+
+What should we build next? Tell us in the comments 👇
+
+#engineering #robot #humanoidrobot #AI #howitworks
+
+**YouTube tags:** humanoid robot, how humanoid robots work, how to build a robot, robotics, embodied AI, robot balance, robot simulation training, robot hand, artificial intelligence, engineering, how it works, STEM
+
+**TikTok caption:**
+Step 1: give a robot metal bones. Step 2: watch it fall flat 🤖 What job would you teach it first? 👇 #robot #humanoidrobot #engineering #ai #fypviralシ
+
+**Instagram caption:**
+How do you teach metal bones to bring you an apple? 🤖🍎
+
+One problem at a time:
+⚙️ It can't move → motors in the joints
+⚖️ It can't balance → a tilt sensor and feet that feel
+💻 It can't walk → thousands of virtual copies learn by falling
+👀 It's blind → two cameras
+✋ It can't hold anything → hands
+🧠 It doesn't know what to do → embodied AI
+
+What job would you teach it first? 👇
+
+#robot #humanoidrobot #robotics #engineering #ai #embodiedai #howitworks #stem
