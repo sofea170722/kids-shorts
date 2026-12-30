@@ -32,16 +32,16 @@
   "zoom": 1.0,
   "cx": 0.5,
   "cy": 0.5,
-  "y": 330,
+  "y": 285,
   "lines": [
    [
-    "ONLY ONE",
-    190,
+    "ONLY ONE IS SAFE!",
+    120,
     "#FFE14D"
    ],
    [
-    "IS SAFE!",
-    190,
+    "7, 8 or 9?",
+    130,
     "#FFFFFF"
    ]
   ]
