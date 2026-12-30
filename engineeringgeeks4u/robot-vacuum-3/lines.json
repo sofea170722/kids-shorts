@@ -1,0 +1,172 @@
+[
+{
+"text": "Your robot vacuum cleans the whole floor,",
+"cap": [
+"Your *robot vacuum*",
+"cleans the|*whole floor,*"
+],
+"gap": 0.15
+},
+{
+"text": "until it meets the stairs.",
+"cap": [
+"until it meets|*the stairs.*"
+],
+"gap": 0.12
+},
+{
+"text": "So give it giant wheels.",
+"cap": [
+"So give it|*giant wheels.*"
+],
+"gap": 0.5
+},
+{
+"text": "A tall wheel rolls right over a step.",
+"cap": [
+"A *tall wheel* rolls",
+"right *over a step.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it climbs,",
+"cap": [
+"Now it *climbs,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it can't fit under the sofa.",
+"cap": [
+"but it *can't fit*",
+"under *the sofa.*"
+],
+"gap": 0.12
+},
+{
+"text": "So put small wheels on folding legs.",
+"cap": [
+"So put *small wheels*",
+"on *folding legs.*"
+],
+"gap": 0.5
+},
+{
+"text": "They fold flat for the sofa, and stand tall for the stairs.",
+"cap": [
+"They *fold flat*|for the sofa,",
+"and *stand tall*|for the stairs."
+],
+"gap": 0.2
+},
+{
+"text": "Now it does both,",
+"cap": [
+"Now it does *both,*"
+],
+"gap": 0.35
+},
+{
+"text": "but on two wheels, it falls over.",
+"cap": [
+"but on *two wheels,*",
+"it *falls over.*"
+],
+"gap": 0.12
+},
+{
+"text": "So add a balance sensor.",
+"cap": [
+"So add a|*balance sensor.*"
+],
+"gap": 0.5
+},
+{
+"text": "It feels every tilt, and rolls the wheels to catch itself.",
+"cap": [
+"It *feels* every tilt,",
+"and *rolls the wheels*",
+"to *catch itself.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it stays up,",
+"cap": [
+"Now it *stays up,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it can't tell how high the step is.",
+"cap": [
+"but it can't tell",
+"*how high* the step is."
+],
+"gap": 0.12
+},
+{
+"text": "So add a 3D camera.",
+"cap": [
+"So add a|*3D camera.*"
+],
+"gap": 0.5
+},
+{
+"text": "It measures the step. One leg lifts, the weight shifts, and the other leg follows.",
+"cap": [
+"It *measures* the step.",
+"*One leg* lifts,",
+"the *weight shifts,*",
+"and the *other leg*|follows."
+],
+"gap": 0.2
+},
+{
+"text": "Now it reaches the top,",
+"cap": [
+"Now it *reaches*|the top,"
+],
+"gap": 0.35
+},
+{
+"text": "but going down, every step is a hard bump.",
+"cap": [
+"but going *down,*",
+"every step is|a *hard bump.*"
+],
+"gap": 0.12
+},
+{
+"text": "So let the legs bend.",
+"cap": [
+"So let the|*legs bend.*"
+],
+"gap": 0.5
+},
+{
+"text": "They reach down, and soak up the landing, like your knees.",
+"cap": [
+"They *reach down,*",
+"and *soak up*|the landing,",
+"like *your knees.*"
+],
+"gap": 0.2
+},
+{
+"text": "Congratulations.",
+"cap": [
+"*Congratulations.*"
+],
+"gap": 0.45
+},
+{
+"text": "You got a robot that climbs stairs.",
+"cap": [
+"You got a robot",
+"that *climbs stairs.*"
+],
+"gap": 0.15
+}
+]

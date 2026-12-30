@@ -77,6 +77,44 @@ What should Part 3 fix? Tell us in the comments 👇
 
 ---
 
+# How to Build a Robot Vacuum, Part 3
+
+**YouTube title:** How to Build a Robot Vacuum, Part 3 🤖🦿 #Shorts
+
+**YouTube description:**
+Your robot vacuum cleans the whole floor, until it meets the stairs. So let's fix that, one problem at a time.
+
+🛞 Giant wheels roll over a step, but won't fit under the sofa
+🦿 Folding legs: flat for the sofa, tall for the stairs
+⚖️ Balance sensor: feels every tilt and rolls the wheels to catch it
+📷 3D camera: measures the step before one leg lifts
+🦵 Bending legs: soak up the landing on the way down
+
+Watch parts 1 and 2 on the channel. What should Part 4 fix? Tell us in the comments 👇
+
+#Shorts #engineering #robotvacuum #robotics #howitworks
+
+**YouTube tags:** robot vacuum, robot vacuum part 3, stair climbing robot, robot vacuum stairs, robot with legs, balancing robot, 3D camera, robotics, engineering, how it works, smart home, STEM
+
+**TikTok caption:**
+Part 3: the robot vacuum grew legs 🤖🦿 Now it climbs stairs. What should Part 4 fix? 👇 #robotvacuum #engineering #howitworks #robotics #fypviralシ
+
+**Instagram caption:**
+Part 3: it grew legs! 🤖🦿 Your robot vacuum finally climbs the stairs.
+
+Fix one problem at a time:
+🛞 Giant wheels climb, but get stuck at the sofa
+🦿 Folding legs go flat, then stand tall
+⚖️ A balance sensor catches every wobble
+📷 A 3D camera measures each step
+🦵 Bending knees soften the way down
+
+What should Part 4 fix? Tell us in the comments 👇
+
+#robotvacuum #smarthome #robotics #howitworks #stemeducation
+
+---
+
 # Would Your Roblox Boat Float in Real Life?
 
 **YouTube title:** Would Your Roblox Boat Float in Real Life? 🚢🦆 #Shorts
@@ -116,7 +154,7 @@ What should we test next: a plane, a car or a house? 👇
 
 Fan-made. Not affiliated with Roblox.
 
-#roblox #buildaboatfortreasure #engineering #howitworks #physics #stem #3danimation #funny
+#roblox #buildaboatfortreasure #engineering #howitworks #physics
 
 ---
 
