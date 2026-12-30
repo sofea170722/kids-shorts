@@ -294,6 +294,44 @@ Did you know what those metal teeth in the road were for? 👇
 
 ---
 
+# How to Build a Humanoid Robot, Part 2
+
+**YouTube title:** How to Build a Humanoid Robot, Part 2: Robot vs Cat 🤖🐱 #Shorts
+
+**YouTube description:**
+Your humanoid robot helps in the kitchen, until it crushes the glass. So let's fix that, one problem at a time.
+
+✋ Touch sensors: feel the squeeze and stop before the crack
+📋 Planning: embodied AI turns one big job into small steps
+👀 Looking again: many times a second, because the cat moved the cup
+🔋 Battery swap: a small backup keeps it awake while it changes the big one
+🤝 Shared skills: one robot practices, every robot learns
+
+What should it learn next? Tell us in the comments 👇
+
+#Shorts #humanoidrobot #embodiedai #robotics #engineering
+
+**YouTube tags:** humanoid robot, embodied AI, humanoid robot part 2, robot vs cat, robot hand, touch sensor, AI robot, home robot, robot battery swap, robotics, engineering, how it works, STEM
+
+**TikTok caption:**
+Part 2: embodied AI robot vs one very annoying cat 🤖🐱 What should it learn next? 👇 #humanoidrobot #embodiedai #robot #engineering #fypviralシ
+
+**Instagram caption:**
+Part 2: robot vs cat 🤖🐱 Can embodied AI survive a real kitchen?
+
+One problem at a time:
+✋ It crushes the glass → touch sensors in the fingertips
+📋 It freezes at "clean up" → AI that plans small steps
+👀 The cat moves the cup → it looks again, many times a second
+🔋 The battery dies → it swaps its own
+🤝 It only knows one kitchen → robots share what they learn
+
+What should it learn next? 👇
+
+#humanoidrobot #embodiedai #robotics #engineering #howitworks
+
+---
+
 # How to Build a Humanoid Robot
 
 **YouTube title:** How to Build a Humanoid Robot 🤖🍎 #Shorts

@@ -1,0 +1,170 @@
+[
+{
+"text": "Your humanoid robot helps in the kitchen,",
+"cap": [
+"Your *humanoid robot*",
+"helps in|*the kitchen,*"
+],
+"gap": 0.15
+},
+{
+"text": "until it crushes the glass.",
+"cap": [
+"until it|*crushes* the glass."
+],
+"gap": 0.12
+},
+{
+"text": "So add touch sensors to the fingertips.",
+"cap": [
+"So add|*touch sensors*",
+"to the *fingertips.*"
+],
+"gap": 0.5
+},
+{
+"text": "They feel how hard it squeezes, and stop before the crack.",
+"cap": [
+"They *feel* how hard|it squeezes,",
+"and *stop*|before the crack."
+],
+"gap": 0.2
+},
+{
+"text": "Now it's gentle,",
+"cap": [
+"Now it's *gentle,*"
+],
+"gap": 0.35
+},
+{
+"text": "but say clean up, and it freezes.",
+"cap": [
+"but say|*clean up,*",
+"and it *freezes.*"
+],
+"gap": 0.12
+},
+{
+"text": "So teach the AI to plan.",
+"cap": [
+"So teach the AI|*to plan.*"
+],
+"gap": 0.5
+},
+{
+"text": "It turns one big job into small steps, and does them in order.",
+"cap": [
+"It turns|*one big job*",
+"into *small steps,*",
+"and does them|*in order.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it tidies up,",
+"cap": [
+"Now it *tidies up,*"
+],
+"gap": 0.35
+},
+{
+"text": "but the cat moves the cup, and it grabs air.",
+"cap": [
+"but *the cat*|moves the cup,",
+"and it|*grabs air.*"
+],
+"gap": 0.12
+},
+{
+"text": "So make it look again, many times a second.",
+"cap": [
+"So make it|*look again,*",
+"*many times*|a second."
+],
+"gap": 0.5
+},
+{
+"text": "It spots the change, and fixes its reach on the way.",
+"cap": [
+"It *spots*|the change,",
+"and *fixes its reach*|on the way."
+],
+"gap": 0.2
+},
+{
+"text": "Now it keeps up,",
+"cap": [
+"Now it *keeps up,*"
+],
+"gap": 0.35
+},
+{
+"text": "but in a few hours, the battery dies.",
+"cap": [
+"but in|*a few hours,*",
+"the battery *dies.*"
+],
+"gap": 0.12
+},
+{
+"text": "So let it change its own battery.",
+"cap": [
+"So let it change|*its own battery.*"
+],
+"gap": 0.5
+},
+{
+"text": "A small backup keeps it awake, while it swaps the big one.",
+"cap": [
+"A *small backup*|keeps it awake,",
+"while it *swaps*|the big one."
+],
+"gap": 0.2
+},
+{
+"text": "Now it works all day,",
+"cap": [
+"Now it works|*all day,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it only knows one kitchen.",
+"cap": [
+"but it only knows|*one kitchen.*"
+],
+"gap": 0.12
+},
+{
+"text": "So let robots share what they learn.",
+"cap": [
+"So let robots",
+"*share* what they learn."
+],
+"gap": 0.5
+},
+{
+"text": "One robot practices, and every robot gets the skill.",
+"cap": [
+"*One robot*|practices,",
+"and *every robot*|gets the skill."
+],
+"gap": 0.2
+},
+{
+"text": "Congratulations.",
+"cap": [
+"*Congratulations.*"
+],
+"gap": 0.45
+},
+{
+"text": "You got a robot that learns.",
+"cap": [
+"You got a robot",
+"that *learns.*"
+],
+"gap": 0.15
+}
+]
