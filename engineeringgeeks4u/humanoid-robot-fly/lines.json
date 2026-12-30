@@ -1,0 +1,177 @@
+[
+{
+"text": "You asked for a robot that flies.",
+"cap": [
+"You asked for",
+"a robot|*that flies.*"
+],
+"gap": 0.15
+},
+{
+"text": "Strap on one jet, and it spins like a firework.",
+"cap": [
+"Strap on|*one jet,*",
+"and it *spins*|like a firework."
+],
+"gap": 0.25
+},
+{
+"text": "So use four.",
+"cap": [
+"So use *four.*"
+],
+"gap": 0.4
+},
+{
+"text": "Two on the back, two on the arms, blasting down harder than the robot weighs.",
+"cap": [
+"*Two on the back,*",
+"*two on the arms,*",
+"*blasting down*",
+"harder than|the robot weighs."
+],
+"gap": 0.2
+},
+{
+"text": "Now it lifts off,",
+"cap": [
+"Now it *lifts off,*"
+],
+"gap": 0.35
+},
+{
+"text": "but one gust of wind flips it.",
+"cap": [
+"but one gust|of wind *flips it.*"
+],
+"gap": 0.12
+},
+{
+"text": "So let the arms steer.",
+"cap": [
+"So let|*the arms steer.*"
+],
+"gap": 0.5
+},
+{
+"text": "Sensors feel the tilt, and the arms point the jets to push back.",
+"cap": [
+"Sensors|*feel the tilt,*",
+"and the arms|*point the jets*",
+"to *push back.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it hovers,",
+"cap": [
+"Now it *hovers,*"
+],
+"gap": 0.35
+},
+{
+"text": "but the exhaust cooks its legs.",
+"cap": [
+"but the exhaust|*cooks its legs.*"
+],
+"gap": 0.12
+},
+{
+"text": "So add heat shields.",
+"cap": [
+"So add|*heat shields.*"
+],
+"gap": 0.5
+},
+{
+"text": "Thin metal plates, with an air gap, keep the heat away.",
+"cap": [
+"*Thin metal plates,*",
+"with an *air gap,*",
+"keep|the *heat away.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it stays cool,",
+"cap": [
+"Now it *stays cool,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it burns all its fuel in minutes.",
+"cap": [
+"but it burns|*all its fuel*",
+"*in minutes.*"
+],
+"gap": 0.12
+},
+{
+"text": "So add folding wings.",
+"cap": [
+"So add|*folding wings.*"
+],
+"gap": 0.5
+},
+{
+"text": "At high speed, the wings hold it up, and the jets only push it forward.",
+"cap": [
+"At *high speed,*",
+"*the wings*|hold it up,",
+"and the jets only|*push it forward.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it flies far,",
+"cap": [
+"Now it *flies far,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it lands like a meteor.",
+"cap": [
+"but it lands|*like a meteor.*"
+],
+"gap": 0.12
+},
+{
+"text": "So teach it to brake.",
+"cap": [
+"So teach it|*to brake.*"
+],
+"gap": 0.6
+},
+{
+"text": "It leans back, fires the jets, and bends its knees.",
+"cap": [
+"It *leans back,*",
+"*fires the jets,*",
+"and *bends its knees.*"
+],
+"gap": 0.2
+},
+{
+"text": "Congratulations.",
+"cap": [
+"*Congratulations.*"
+],
+"gap": 0.45
+},
+{
+"text": "You got a flying robot.",
+"cap": [
+"You got a|*flying robot.*"
+],
+"gap": 0.15
+},
+{
+"text": "And the cat wants one too.",
+"cap": [
+"And *the cat*|wants one too."
+],
+"gap": 0.45
+}
+]

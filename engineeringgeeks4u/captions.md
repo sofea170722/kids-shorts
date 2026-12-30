@@ -294,6 +294,48 @@ Did you know what those metal teeth in the road were for? 👇
 
 ---
 
+# How to Build a Flying Robot
+
+**YouTube title:** How to Build a Flying Humanoid Robot 🤖🔥 You Asked for This #Shorts
+
+**YouTube description:**
+A viewer commented "oke now build this". So we built a humanoid robot that flies, one problem at a time.
+
+🔥 One jet spins it, four jets lift it
+🎯 Arm jets steer against the wind
+🛡️ Heat shields with an air gap keep 800 °C exhaust off the legs
+🪽 Folding wings save fuel at high speed
+🛬 Lean back, fire the jets, bend the knees
+
+Is it real? In 2025 an Italian lab flew a jet-powered humanoid called iRonCub3. It has two jets on its arms and two on its back, and it hovered about 50 cm up. The wings, the landing and the cat are our own ideas.
+
+What should we build next? Tell us in the comments 👇
+
+#Shorts #humanoidrobot #flyingrobot #robotics #engineering
+
+**YouTube tags:** flying robot, humanoid robot, jet powered robot, robot that flies, iRonCub, jetpack, embodied AI, robotics, engineering, how it works, robot cat, STEM
+
+**TikTok caption:**
+You asked for a robot that flies 🤖🔥 The cat wants one too 🐱 What should we build next? 👇 #humanoidrobot #flyingrobot #robot #engineering #fypviralシ
+
+**Instagram caption:**
+You asked: "now build this" 🤖🔥 So here's a humanoid robot that flies.
+
+One problem at a time:
+🔥 One jet spins it → use four
+💨 Wind flips it → steer with the arm jets
+🌡️ 800 °C exhaust cooks its legs → heat shields
+⛽ Fuel runs out in minutes → folding wings
+☄️ It lands like a meteor → teach it to brake
+
+Real engineers flew a jet-powered humanoid in 2025. No cat, though 🐱
+
+What should we build next? 👇
+
+#humanoidrobot #flyingrobot #robotics #engineering #howitworks
+
+---
+
 # How to Build a Humanoid Robot, Part 2
 
 **YouTube title:** How to Build a Humanoid Robot, Part 2: Robot vs Cat 🤖🐱 #Shorts
