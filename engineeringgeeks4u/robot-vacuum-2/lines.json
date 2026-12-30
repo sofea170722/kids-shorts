@@ -1,0 +1,202 @@
+[
+{
+"text": "Your robot vacuum cleans the whole room,",
+"cap": [
+"Your *robot vacuum*",
+"cleans the|*whole room,*"
+],
+"gap": 0.15
+},
+{
+"text": "until the battery dies.",
+"cap": [
+"until the|*battery dies.*"
+],
+"gap": 0.12
+},
+{
+"text": "So teach it to find its dock.",
+"cap": [
+"So teach it to|*find its dock.*"
+],
+"gap": 0.6
+},
+{
+"text": "The dock sends out invisible light.",
+"cap": [
+"The dock sends out|*invisible light.*"
+],
+"gap": 0.2
+},
+{
+"text": "The robot follows it home, charges, and picks up where it stopped.",
+"cap": [
+"The robot|*follows it home,*",
+"*charges,*",
+"and picks up|where it *stopped.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it keeps going,",
+"cap": [
+"Now it *keeps going,*"
+],
+"gap": 0.35
+},
+{
+"text": "but its dust bin fills up.",
+"cap": [
+"but its dust bin|*fills up.*"
+],
+"gap": 0.12
+},
+{
+"text": "So put a bigger fan in the dock.",
+"cap": [
+"So put a *bigger fan*",
+"in the *dock.*"
+],
+"gap": 0.45
+},
+{
+"text": "It pulls the dust into a sealed bag.",
+"cap": [
+"It *pulls the dust*",
+"into a *sealed bag.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it empties itself,",
+"cap": [
+"Now it|*empties itself,*"
+],
+"gap": 0.35
+},
+{
+"text": "but sticky spills stay.",
+"cap": [
+"but *sticky spills*|stay."
+],
+"gap": 0.12
+},
+{
+"text": "So add spinning mops.",
+"cap": [
+"So add|*spinning mops.*"
+],
+"gap": 0.45
+},
+{
+"text": "Water softens the mess, and the pads scrub it away.",
+"cap": [
+"*Water* softens|the mess,",
+"and the pads|*scrub it away.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now the floor shines,",
+"cap": [
+"Now the floor|*shines,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it soaks the carpet.",
+"cap": [
+"but it *soaks*|the carpet."
+],
+"gap": 0.12
+},
+{
+"text": "So add a sound sensor.",
+"cap": [
+"So add a|*sound sensor.*"
+],
+"gap": 0.45
+},
+{
+"text": "Hard floors bounce the echo back.",
+"cap": [
+"Hard floors|*bounce the echo* back."
+],
+"gap": 0.2
+},
+{
+"text": "Carpet swallows it, so the mops lift up.",
+"cap": [
+"Carpet|*swallows it,*",
+"so the mops|*lift up.*"
+],
+"gap": 0.25
+},
+{
+"text": "Now the carpet stays dry,",
+"cap": [
+"Now the carpet|*stays dry,*"
+],
+"gap": 0.35
+},
+{
+"text": "but it eats your socks.",
+"cap": [
+"but it *eats*|your socks."
+],
+"gap": 0.12
+},
+{
+"text": "So add a camera, and a small AI brain.",
+"cap": [
+"So add a *camera,*",
+"and a small|*AI brain.*"
+],
+"gap": 0.55
+},
+{
+"text": "It spots the sock, and drives around it.",
+"cap": [
+"It *spots* the sock,",
+"and *drives around* it."
+],
+"gap": 0.2
+},
+{
+"text": "Now it dodges the clutter,",
+"cap": [
+"Now it *dodges*|the clutter,"
+],
+"gap": 0.35
+},
+{
+"text": "but the mops get filthy.",
+"cap": [
+"but the mops|get *filthy.*"
+],
+"gap": 0.12
+},
+{
+"text": "So the dock washes them, and dries them with warm air.",
+"cap": [
+"So the dock|*washes them,*",
+"and dries them|with *warm air.*"
+],
+"gap": 0.45
+},
+{
+"text": "Congratulations.",
+"cap": [
+"*Congratulations.*"
+],
+"gap": 0.45
+},
+{
+"text": "You got a robot that cleans itself.",
+"cap": [
+"You got a robot",
+"that *cleans itself.*"
+],
+"gap": 0.15
+}
+]

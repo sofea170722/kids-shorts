@@ -37,6 +37,46 @@ Save this for the next time yours gets stuck 😄 What should we build next?
 
 ---
 
+# How to Build a Robot Vacuum, Part 2
+
+**YouTube title:** How to Build a Robot Vacuum, Part 2 🤖🧽 #Shorts
+
+**YouTube description:**
+Your robot vacuum cleans the whole room, until the battery dies. So let's fix that, one problem at a time.
+
+🔦 Smart dock: invisible light guides the robot home to charge
+🌀 Bigger fan: pulls the dust out into a sealed bag
+🧽 Spinning mops: water softens the mess and the pads scrub it away
+🔊 Sound sensor: carpet gives a weak echo, so the mops lift up
+📷 Camera and AI: spots the sock and drives around it
+💨 Wash and dry: the dock cleans the mops and dries them with warm air
+
+What should Part 3 fix? Tell us in the comments 👇
+
+#engineering #robotvacuum #robotics #howitworks #STEM
+
+**YouTube tags:** robot vacuum, robot vacuum part 2, how robot vacuums work, self emptying robot vacuum, robot mop, robot vacuum cleaner, AI camera, robotics, engineering, how it works, smart home, STEM
+
+**TikTok caption:**
+Part 2: the robot vacuum that cleans itself 🤖🧽 It ate a sock first. What should Part 3 fix? 👇 #robotvacuum #engineering #howitworks #robotics #fypviralシ
+
+**Instagram caption:**
+Part 2 is here! 🤖🧽 You loved the robot vacuum, so we kept building.
+
+Fix one problem at a time:
+🔦 Invisible light guides it home to charge
+🌀 A bigger fan empties the dust
+🧽 Spinning mops scrub sticky spills
+🔊 A sound sensor lifts the mops on carpet
+📷 A camera and AI save your socks
+💨 The dock washes and dries the mops
+
+What should Part 3 fix? Tell us in the comments 👇
+
+#engineering #robotvacuum #robotics #howitworks #stem #smarthome #technology #3danimation
+
+---
+
 # How to Build a Drone
 
 **YouTube title:** How to Build a Drone 🚁🎥 #Shorts
