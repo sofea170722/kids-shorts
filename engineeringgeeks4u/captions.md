@@ -77,6 +77,49 @@ What should Part 3 fix? Tell us in the comments 👇
 
 ---
 
+# Would Your Roblox Boat Float in Real Life?
+
+**YouTube title:** Would Your Roblox Boat Float in Real Life? 🚢🦆 #Shorts
+
+**YouTube description:**
+You built a boat in Roblox. Drop it in real water, and it sinks. So let's fix it, one problem at a time.
+
+🧱 Solid metal sinks like a rock
+🌊 A big, light hull lets the water hold it up
+↔️ Wide, with heavy blocks low, stops it tipping over
+🚪 Sealed rooms keep one hole from sinking the boat
+⚙️ A propeller pushes, a rudder steers
+💰 And the treasure? That's a problem
+
+What should we test next? Tell us in the comments 👇
+
+Fan-made engineering video. Not affiliated with or endorsed by Roblox Corporation. All 3D models are our own.
+
+#Shorts #roblox #engineering #buildaboatfortreasure
+
+**YouTube tags:** roblox, roblox boat, build a boat for treasure, would it float, why boats float, buoyancy, engineering, how it works, boat building, physics, funny, STEM
+
+**TikTok caption:**
+Would your Roblox boat float in real life? 🚢 Even the duck is faster 🦆 What should we test next? 👇 #roblox #buildaboatfortreasure #engineering #howitworks #fypviralシ
+
+**Instagram caption:**
+Would your Roblox boat float in real life? 🚢🦆
+
+Spoiler: you built a submarine. So we fixed it, one problem at a time:
+🧱 Hollow it out, so the water can hold it up
+↔️ Make it wide, with the heavy blocks low
+🚪 Add sealed rooms, so one hole won't sink it
+⚙️ Add an engine, a propeller and a rudder
+💰 Then load all the gold...
+
+What should we test next: a plane, a car or a house? 👇
+
+Fan-made. Not affiliated with Roblox.
+
+#roblox #buildaboatfortreasure #engineering #howitworks #physics #stem #3danimation #funny
+
+---
+
 # How to Build a Drone
 
 **YouTube title:** How to Build a Drone 🚁🎥 #Shorts
