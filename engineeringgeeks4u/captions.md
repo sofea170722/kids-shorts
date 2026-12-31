@@ -294,6 +294,48 @@ Did you know what those metal teeth in the road were for? 👇
 
 ---
 
+# How to Build a Scary Movie Robot
+
+**YouTube title:** How to Build a Scary Movie Robot 🤖😱 You Asked for This #Shorts
+
+**YouTube description:**
+A viewer commented "oke now build this". So we built a scary movie-style robot, one problem at a time.
+
+💪 Air muscles: short and fat when pumped, so they pull the bones
+🖐️ Silicone skin: tiny sensors feel every touch
+🌡️ Heat vision: warm things glow, even with the lights off
+🫠 Metal that melts: gallium turns liquid at about 30 °C
+🛑 A stop button: because every scary robot needs one
+
+Is the melting robot real? Yes, but only toy size. In 2023 scientists melted a tiny metal figure with a magnetic field, drew it out through the bars of a cage, and set it hard again in a mold.
+
+What should we build next? Tell us in the comments 👇
+
+#Shorts #robot #humanoidrobot #robotics #engineering
+
+**YouTube tags:** scary robot, movie robot, humanoid robot, artificial muscles, robot skin, liquid metal robot, gallium, heat vision, embodied AI, robotics, engineering, how it works, STEM
+
+**TikTok caption:**
+You asked for the scary movie robot 🤖😱 The cat keeps the stop button 🐱 What should we build next? 👇 #humanoidrobot #scaryrobot #robot #engineering #fypviralシ
+
+**Instagram caption:**
+You asked for the scary movie robot 🤖😱
+
+One problem at a time:
+🚪 It moves like a rusty door → air muscles
+🏃 Everyone runs away → soft skin that feels touch
+🌑 It's useless in the dark → heat vision
+🔒 A locked gate stops it → metal that melts
+🛑 Nothing stops it → a stop button (the cat has it)
+
+The melting metal robot is real, but only toy size so far.
+
+What should we build next? 👇
+
+#humanoidrobot #scaryrobot #robotics #engineering #howitworks
+
+---
+
 # How to Build a Flying Robot
 
 **YouTube title:** How to Build a Flying Humanoid Robot 🤖🔥 You Asked for This #Shorts

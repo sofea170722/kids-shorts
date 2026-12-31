@@ -1,0 +1,174 @@
+[
+{
+"text": "You asked for the scary movie robot.",
+"cap": [
+"You asked for",
+"the *scary*|*movie robot.*"
+],
+"gap": 0.2
+},
+{
+"text": "Start with a metal skeleton, and it moves like a rusty door.",
+"cap": [
+"Start with|a *metal skeleton,*",
+"and it moves|like a *rusty door.*"
+],
+"gap": 0.25
+},
+{
+"text": "So add artificial muscles.",
+"cap": [
+"So add|*artificial muscles.*"
+],
+"gap": 0.45
+},
+{
+"text": "Pump in air, they get short and fat, and pull the bones like yours.",
+"cap": [
+"*Pump in air,*",
+"they get|*short and fat,*",
+"and *pull the bones*|like yours."
+],
+"gap": 0.2
+},
+{
+"text": "Now it moves smoothly,",
+"cap": [
+"Now it|moves *smoothly,*"
+],
+"gap": 0.35
+},
+{
+"text": "but everyone runs away.",
+"cap": [
+"but everyone|*runs away.*"
+],
+"gap": 0.12
+},
+{
+"text": "So give it skin.",
+"cap": [
+"So give it *skin.*"
+],
+"gap": 0.5
+},
+{
+"text": "Soft silicone, full of tiny sensors, feels every touch.",
+"cap": [
+"*Soft silicone,*",
+"full of|*tiny sensors,*",
+"*feels* every touch."
+],
+"gap": 0.2
+},
+{
+"text": "Now it blends in,",
+"cap": [
+"Now it *blends in,*"
+],
+"gap": 0.4
+},
+{
+"text": "but it's useless in the dark.",
+"cap": [
+"but it's useless|*in the dark.*"
+],
+"gap": 0.2
+},
+{
+"text": "So add heat vision.",
+"cap": [
+"So add|*heat vision.*"
+],
+"gap": 0.55
+},
+{
+"text": "Warm things glow, even with the lights off.",
+"cap": [
+"*Warm things glow,*",
+"even with|the *lights off.*"
+],
+"gap": 0.2
+},
+{
+"text": "Now it finds everyone,",
+"cap": [
+"Now it *finds*|everyone,"
+],
+"gap": 0.35
+},
+{
+"text": "but a locked gate stops it.",
+"cap": [
+"but *a locked gate*|stops it."
+],
+"gap": 0.12
+},
+{
+"text": "So try metal that melts.",
+"cap": [
+"So try|*metal that melts.*"
+],
+"gap": 0.5
+},
+{
+"text": "A magnet heats this tiny robot, it flows through the bars, then sets hard in a mold.",
+"cap": [
+"*A magnet heats*|this tiny robot,",
+"it *flows*|through the bars,",
+"then *sets hard*|in a mold."
+],
+"gap": 0.2
+},
+{
+"text": "Now bars can't stop it,",
+"cap": [
+"Now bars|*can't stop it,*"
+],
+"gap": 0.35
+},
+{
+"text": "and that should worry you.",
+"cap": [
+"and that should|*worry you.*"
+],
+"gap": 0.12
+},
+{
+"text": "So add a stop button.",
+"cap": [
+"So add|*a stop button.*"
+],
+"gap": 0.5
+},
+{
+"text": "One press cuts the power. No sequel.",
+"cap": [
+"*One press*|cuts the power.",
+"*No sequel.*"
+],
+"gap": 0.25
+},
+{
+"text": "Congratulations.",
+"cap": [
+"*Congratulations.*"
+],
+"gap": 0.45
+},
+{
+"text": "You got a scary robot with good manners.",
+"cap": [
+"You got|a *scary robot*",
+"with *good manners.*"
+],
+"gap": 0.15
+},
+{
+"text": "And the cat keeps the button.",
+"cap": [
+"And *the cat*|keeps the button."
+],
+"gap": 0.4
+}
+]
