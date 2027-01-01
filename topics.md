@@ -60,5 +60,5 @@ Each topic must be checked against a reliable source before use. Strike through 
 
 ## Sunday documentaries (10+ minutes, one topic each)
 - ~~The deepest dive: a journey to the bottom of the ocean~~ (2026-12-27)
-- **2027-01-03 (chosen 2026-12-25 because the owner asked for "popular and attractive"): Dinosaurs. "Where Did the Dinosaurs Go?"** Ollie travels back in a time machine, meets the dinosaurs one by one, sees the asteroid from far away (gentle, not scary), and finds the twist: birds are living dinosaurs. Be careful with facts that scientists still discuss (for example the Tanis fossil site); say "scientists think".
+- ~~Dinosaurs: "Where Did the Dinosaurs Go?"~~ (2027-01-03)
 - Later ideas: a trip through the solar system; inside a volcano; a journey through the human body
