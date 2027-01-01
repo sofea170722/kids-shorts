@@ -66,7 +66,7 @@ Channel: KidsStories4u (YouTube channel id UCzF6q8PcKRiz9KDM4EiaNlg), Made for K
 10b. On Sundays, also do the weekly check described in PLAYBOOK.md.
 
 ## Sundays: documentary (long-form, for watch hours and TV viewing)
-**Before starting, look under "Compilations" in log.md: if the coming Sunday is already there, do not make it again. (Done: 2026-12-27 The Deepest Dive; 2027-01-03 Where Did the Dinosaurs Go?, waiting for approval.)**
+**Before starting, look under "Compilations" in log.md: if the coming Sunday is already there, do not make it again. (Done: 2026-12-27 The Deepest Dive; 2027-01-03 Where Did the Dinosaurs Go?, approved.)**
 **Every Sunday is a documentary on one new educational topic (owner's decision, 2026-12-25): no quizzes, no recap. Each one still needs the owner's yes before upload.** How a documentary is made: script.py (words, depth, chapters) -> tools/narrate.py with "gap" -> script.py timing -> scene3d.js + animals.js -> part.sh for 30-second stretches, 4 at a time -> cues.py + tools/ambient.py -> mix.sh in the episode folder.
 GitHub refuses files over 100 MB: if the result is bigger, re-encode with `-c:v libx264 -preset medium -tune animation -crf 27 -c:a copy` (185 MB became 91 MB, still sharp).
 RETIRED (only if the owner asks for a compilation): Besides the daily Short, on Sundays also build "Ollie's Week of Fun Facts #N" (N = number of compilations in log.md + 1):
