@@ -34,5 +34,20 @@
   "https://www.eurekalert.org/news-releases/1082535"
  ],
  "note": "Weekend documentary (owner's request 2026-12-25: documentary style, no quiz or recap). Approved by the owner 2026-12-25 for YouTube only: public since 2026-12-27 10:00 MYT.",
- "youtube_id": "m7nbNtJRqJg"
+ "youtube_id": "m7nbNtJRqJg",
+ "thumb": {
+  "wide": true,
+  "t": 242.3,
+  "zoom": 1.16,
+  "cx": 0.45,
+  "cy": 0.6,
+  "lines": [
+   [
+    "WHAT IS THAT?!",
+    150,
+    "#FFE14D",
+    640
+   ]
+  ]
+ }
 }
