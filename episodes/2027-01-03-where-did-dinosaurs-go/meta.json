@@ -35,5 +35,20 @@
   "https://www.smithsonianmag.com/science-nature/why-birds-survived-and-dinosaurs-went-extinct-after-asteroid-hit-earth-180975801/",
   "https://museumsvictoria.com.au/melbournemuseum/whats-on/triceratops-fate-of-the-dinosaurs/play/are-birds-really-dinosaurs/"
  ],
- "note": "Waiting for the owner's approval (review Saturday 2 January)."
+ "note": "Waiting for the owner's approval (review Saturday 2 January).",
+ "thumb": {
+  "wide": true,
+  "t": 438.88,
+  "zoom": 1.12,
+  "cx": 0.53,
+  "cy": 0.47,
+  "lines": [
+   [
+    "STILL HERE?!",
+    165,
+    "#FFE14D",
+    630
+   ]
+  ]
+ }
 }
