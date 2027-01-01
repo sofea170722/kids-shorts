@@ -1,5 +1,5 @@
 """Calm film music for long documentaries: slow warm chords, soft bells, deep hum and sea sounds. Usage: python3 ambient.py DURATION cues.json out.wav [seed]
-cues.json: {"mood": [[t, 0..1], ...]  (0 = bright and sunny, 1 = deep, dark and slow), "sfx": [["ping", t], ["bubbles", t], ["whoosh", t], ["thump", t], ["shine", t], ["snap", t], ["squeak", t], ["splash", t]]}"""
+cues.json: {"mood": [[t, 0..1], ...]  (0 = bright and sunny, 1 = deep, dark and slow), "sfx": [["ping", t], ["bubbles", t], ["whoosh", t], ["thump", t], ["shine", t], ["snap", t], ["squeak", t], ["splash", t], "roar", "horn", "chirp", "cluck"]}"""
 import sys, json, wave, numpy as np
 SR = 44100; DUR = float(sys.argv[1]); Q = json.load(open(sys.argv[2])); N = int(SR * DUR); rng = np.random.default_rng(int(sys.argv[4]) if len(sys.argv) > 4 else 5); out = np.zeros(N + SR * 12, np.float32)
 mt, mv = zip(*Q['mood']); mood = lambda t: float(np.interp(t, mt, mv)); hz = lambda m: 440 * 2 ** ((m - 69) / 12)
@@ -33,6 +33,16 @@ def fx(n):
     if n == 'thump': t = np.arange(int(1.2 * SR)) / SR; return 0.6 * np.sin(2 * np.pi * (52 * t + 9 * (1 - np.exp(-9 * t)))) * np.exp(-5 * t)
     if n == 'snap': t = np.arange(int(0.3 * SR)) / SR; return 0.5 * (rng.standard_normal(len(t)) * np.exp(-90 * t) + np.sin(2 * np.pi * 190 * t) * np.exp(-22 * t))
     if n == 'squeak': t = np.arange(int(0.35 * SR)) / SR; return 0.16 * np.sin(2 * np.pi * (1300 * t + 900 * t * t)) * np.sin(np.pi * t / 0.35) ** 2
+    if n == 'roar': t = np.arange(int(1.9 * SR)) / SR; f = 95 - 28 * t; ph = 2 * np.pi * np.cumsum(f * (1 + 0.05 * np.sin(2 * np.pi * 27 * t))) / SR; s = sum(np.sin(k * ph) / k for k in range(1, 12)); return 0.26 * np.tanh(1.5 * s + 2.5 * lp(rng.standard_normal(len(t)), 10)) * np.clip(t / 0.18, 0, 1) * np.clip((1.9 - t) / 0.9, 0, 1)
+    if n == 'horn': t = np.arange(int(1.8 * SR)) / SR; f = 98 + 20 * np.clip((t - 0.55) / 0.3, 0, 1) - 14 * np.clip((t - 1.2) / 0.5, 0, 1); ph = 2 * np.pi * np.cumsum(f * (1 + 0.006 * np.sin(2 * np.pi * 5 * t))) / SR; return 0.22 * sum(a * np.sin(k * ph) for k, a in ((1, 1), (2, .7), (3, .5), (4, .3), (5, .15))) * np.clip(t / 0.15, 0, 1) * np.clip((1.8 - t) / 0.5, 0, 1)
+    if n == 'chirp':
+        s = np.zeros(int(1.3 * SR))
+        for q, (f0, f1, d) in enumerate([(3200, 4300, .09), (4200, 3300, .1), (3500, 4700, .08), (4600, 3600, .12), (3900, 4400, .1)]): t = np.arange(int(d * SR)) / SR; x = np.sin(2 * np.pi * (f0 * t + (f1 - f0) * t * t / d / 2)) * np.sin(np.pi * t / d) ** 2; j = int(q * 0.19 * SR); s[j:j + len(x)] += x
+        return 0.09 * s
+    if n == 'cluck':
+        s = np.zeros(int(1.1 * SR))
+        for q, (at_, f0, d) in enumerate([(0, 420, .07), (.2, 440, .07), (.38, 430, .07), (.56, 620, .24)]): t = np.arange(int(d * SR)) / SR; ph = 2 * np.pi * (f0 * t + f0 * 0.8 * t * t); x = sum(np.sin(k * ph) / k for k in range(1, 6)) * np.sin(np.pi * t / d) ** 1.2; j = int(at_ * SR); s[j:j + len(x)] += x
+        return 0.12 * s
     if n == 'shine':
         s = np.zeros(int(3.4 * SR))
         for q, m in enumerate([76, 79, 83, 86, 91]): b = bell(m, 2.6, 0.09); j = int(q * 0.11 * SR); s[j:j + len(b)] += b[:len(s) - j]
